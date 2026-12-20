@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="%%KEEL%%">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>%%FIRMA%% · kujundusnäidis · Gradiart</title>
+<meta name="description" content="Gradiart OÜ kujundusnäidis firmale %%FIRMA%%.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0f14;--bg2:#121721;--card:#161c27;--line:#263042;--txt:#e9eef5;--mut:#9aa7b8;--acc:#9fc0e4;--metal:linear-gradient(120deg,#e8eef6 0%,#a9bfd8 38%,#6f8fb3 62%,#dce6f1 100%)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:16px/1.6 Montserrat,system-ui,sans-serif}
+a{color:inherit}
+html:not([lang=ru]) .ru,html[lang=ru] .et{display:none!important}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+.top{position:sticky;top:0;z-index:10;background:#0c0f14e6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:64px}
+.brand{font:600 24px/1 Spectral,serif;letter-spacing:.3px;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;text-decoration:none}
+.pill{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:5px 11px}
+.lang{margin-left:auto;display:flex;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.lang button{font:600 13px Montserrat,sans-serif;border:0;background:none;color:var(--mut);padding:8px 13px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--txt);color:var(--bg)}
+.hero{padding:64px 0 34px}
+.kick{color:var(--acc);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+h1{font:500 clamp(34px,5.4vw,60px)/1.08 Spectral,serif;margin:14px 0 18px;max-width:17em;letter-spacing:-.3px}
+h1 em{font-style:normal;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:18px;max-width:40em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;border-radius:30px;padding:14px 24px;border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.btn:hover{border-color:var(--acc);transform:translateY(-1px)}
+.btn.main{background:var(--metal);color:#0c0f14;border:0}
+.cmp{padding:26px 0 70px}
+.tabs{display:inline-flex;background:var(--bg2);border:1px solid var(--line);border-radius:30px;padding:4px;margin-bottom:22px}
+.tabs button{font:600 14px Montserrat,sans-serif;border:0;background:none;color:var(--mut);padding:9px 18px;border-radius:24px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--card);color:var(--txt);box-shadow:0 0 0 1px var(--line)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.side h2{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-bottom:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.side.new h2{color:var(--acc)}
+.side h2 small{font-size:13px;text-transform:none;letter-spacing:0;font-weight:500;opacity:.8}
+.frame{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;position:relative}
+.side.new .frame{border-color:#3a5576;box-shadow:0 24px 60px #0009}
+.dots{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line)}.dots i{width:9px;height:9px;border-radius:50%;background:#2c3646}
+.shot{display:block;width:100%;height:auto;aspect-ratio:1280/800;object-fit:cover;object-position:top;background:#1b2230}
+.phone .frame{width:min(300px,100%);margin:auto;border-radius:34px;padding:10px;background:#0a0d12}
+.phone .dots{display:none}
+.phone .shot{aspect-ratio:390/844;border-radius:24px}
+.miss{display:none;aspect-ratio:1280/800;place-items:center;text-align:center;padding:30px;color:var(--mut)}
+.phone .miss{aspect-ratio:390/844}
+.frame.err .shot{display:none}.frame.err .miss{display:grid}
+.open{position:absolute;right:14px;bottom:14px;background:#0c0f14d9;border:1px solid var(--line);border-radius:20px;padding:7px 14px;font-size:13px;font-weight:600}
+.sec{padding:70px 0;border-top:1px solid var(--line)}
+.sec h3{font:500 clamp(28px,3.6vw,40px)/1.15 Spectral,serif;margin-bottom:26px}
+.list{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.row>div{padding:18px 22px}
+.row .was{color:var(--mut);border-right:1px solid var(--line)}
+.row b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px;color:var(--mut);font-weight:600}
+.row .now b{color:var(--acc)}
+.row.solo{grid-template-columns:minmax(0,1fr)}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.price{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.price p{color:var(--mut)}
+.price strong{display:block;font:500 34px/1.1 Spectral,serif;margin-top:10px;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.note{color:var(--mut);margin-top:18px;max-width:46em}
+.cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:36px}
+.cta h3{margin-bottom:10px}
+.cta dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.cta dt{color:var(--mut)}.cta dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+footer{padding:34px 0 50px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer p+p{margin-top:8px}
+@media(max-width:760px){.pair,.cta,.row{grid-template-columns:minmax(0,1fr)}.row .was{border-right:0;border-bottom:1px solid var(--line)}.hero{padding-top:40px}.cta{padding:26px}.pill{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="https://gradiart.eu" target="_blank" rel="noopener">Gradiart</a>
+<span class="pill"><span class="et">Kujundusnäidis</span><span class="ru">Пример дизайна</span></span>
+<div class="lang" role="group" aria-label="Keel / Язык"><button type="button" data-l="et">ET</button><button type="button" data-l="ru">RU</button></div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<p class="kick"><span class="et">Firmale %%FIRMA%%</span><span class="ru">Для %%FIRMA%%</span></p>
+<h1><span class="et">Kuidas võiks teie koduleht <em>välja näha</em></span><span class="ru">Каким мог бы быть <em>ваш сайт</em></span></h1>
+<p class="lead"><span class="et">Vaatasime teie praegust kodulehte %%DOMEEN%% ja tegime omal algatusel uue avalehe näidise. Allpool on võrdlus: kuidas on praegu ja mida pakume.</span><span class="ru">Мы посмотрели ваш сайт %%DOMEEN%% и по своей инициативе сделали пример новой главной страницы. Ниже сравнение: как сейчас и что мы предлагаем.</span></p>
+<div class="btns"><a class="btn main" id="openNew" href="uus/"><span class="et">Ava uus kujundus</span><span class="ru">Открыть новый дизайн</span> →</a><a class="btn" id="mail" href="mailto:%%KONTAKT%%"><span class="et">Kirjutage meile</span><span class="ru">Написать нам</span></a></div>
+</div></section>
+
+<section class="cmp"><div class="wrap" id="cmp">
+<div class="tabs" role="group"><button type="button" data-v="pc" aria-pressed="true"><span class="et">Arvutis</span><span class="ru">Компьютер</span></button><button type="button" data-v="phone" aria-pressed="false"><span class="et">Telefonis</span><span class="ru">Телефон</span></button></div>
+<div class="pair">
+<div class="side"><h2><span class="et">Praegu</span><span class="ru">Сейчас</span> <small>%%DOMEEN%% · %%KUUPAEV%%</small></h2>
+<a class="frame" href="%%URL%%" target="_blank" rel="noopener nofollow"><div class="dots"><i></i><i></i><i></i></div><img class="shot" data-pc="enne-arvuti.jpg" data-phone="enne-telefon.jpg" src="enne-arvuti.jpg" alt=""><div class="miss"><span><span class="et">Ekraanipilt valmib mõne minuti jooksul.</span><span class="ru">Снимок экрана появится через несколько минут.</span></span></div></a></div>
+<div class="side new"><h2><span class="et">Meie ettepanek</span><span class="ru">Наше предложение</span> <small>Gradiart</small></h2>
+<a class="frame" id="openNew2" href="uus/"><div class="dots"><i></i><i></i><i></i></div><img class="shot" data-pc="uus-arvuti.jpg" data-phone="uus-telefon.jpg" src="uus-arvuti.jpg" alt=""><div class="miss"><span><span class="et">Ekraanipilt valmib mõne minuti jooksul.</span><span class="ru">Снимок экрана появится через несколько минут.</span></span></div><span class="open"><span class="et">Ava →</span><span class="ru">Открыть →</span></span></a></div>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<h3><span class="et">Mis muutub</span><span class="ru">Что меняется</span></h3>
+<div class="list">
+%%MUUTUSED%%
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<h3><span class="et">Hind</span><span class="ru">Цена</span></h3>
+<div class="prices">
+%%HINNAD%%
+</div>
+<p class="note"><span class="et">Näidis on tasuta ega kohusta teid millekski. Täpne hind sõltub sisust ja soovidest.</span><span class="ru">Пример бесплатный и ни к чему вас не обязывает. Точная цена зависит от содержания и пожеланий.</span></p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="cta">
+<div><h3><span class="et">Kas näidis meeldib?</span><span class="ru">Понравился пример?</span></h3>
+<p class="lead"><span class="et">Kirjutage meile – kohandame selle teile sobivaks ja vastame küsimustele.</span><span class="ru">Напишите нам — доработаем его под вас и ответим на вопросы.</span></p>
+<div class="btns"><a class="btn main" id="mail2" href="mailto:%%KONTAKT%%"><span class="et">Kirjutage meile</span><span class="ru">Написать нам</span></a></div></div>
+<dl><dt><span class="et">Kontakt</span><span class="ru">Контакт</span></dt><dd>Aleksandr, Gradiart OÜ</dd><dt>E-mail</dt><dd><a href="mailto:%%KONTAKT%%">%%KONTAKT%%</a></dd><dt><span class="et">Koduleht</span><span class="ru">Сайт</span></dt><dd><a href="https://gradiart.eu" target="_blank" rel="noopener">gradiart.eu</a></dd></dl>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<p><span class="et">See leht on tehtud Gradiart OÜ omal algatusel ainult firmale %%FIRMA%%. See ei ole firma %%FIRMA%% ametlik leht ega seotud temaga. Praeguse kodulehe ekraanipilt on tehtud %%KUUPAEV%%. Uue kujunduse pildid on illustratiivsed.</span><span class="ru">Эта страница сделана Gradiart OÜ по собственной инициативе только для %%FIRMA%%. Это не официальная страница %%FIRMA%% и она с ней не связана. Снимок нынешнего сайта сделан %%KUUPAEV%%. Фото в новом дизайне иллюстративные.</span></p>
+<p><span class="et">Kui te ei soovi meilt rohkem kirju, vastake meie kirjale „Ei soovi“.</span><span class="ru">Если не хотите получать от нас письма, ответьте на наше письмо «Не писать».</span> · Gradiart OÜ · reg. 17643127 · gradiart.eu</p>
+</div></footer>
+
+<script>
+{
+const d=document,root=d.documentElement,subj={et:%%SUBJ_ET%%,ru:%%SUBJ_RU%%};
+const setL=l=>{root.lang=l;d.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));
+ for(const id of['openNew','openNew2'])d.getElementById(id).href='uus/'+(l==='ru'?'#ru':'');
+ for(const id of['mail','mail2'])d.getElementById(id).href='mailto:%%KONTAKT%%?subject='+encodeURIComponent(subj[l])};
+d.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{setL(b.dataset.l);history.replaceState(null,'',b.dataset.l==='ru'?'#ru':'#et')});
+setL(location.hash==='#ru'?'ru':location.hash==='#et'?'et':root.lang);
+const shots=[...d.querySelectorAll('.shot')];
+shots.forEach(i=>{const f=i.closest('.frame');i.onerror=()=>f.classList.add('err');i.onload=()=>f.classList.remove('err');if(i.complete&&!i.naturalWidth)f.classList.add('err')});
+d.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{const v=b.dataset.v;d.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));d.getElementById('cmp').classList.toggle('phone',v==='phone');shots.forEach(i=>{i.closest('.frame').classList.remove('err');i.src=i.dataset[v]})});
+}
+</script>
+</body>
+</html>

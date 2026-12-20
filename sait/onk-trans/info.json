@@ -1,0 +1,19 @@
+{
+  "id": "onk-trans",
+  "firma": "ONK-Trans OÜ",
+  "url": "https://autoservis.ee/",
+  "domeen": "autoservis.ee",
+  "kuupaev": "20.12.2026",
+  "keel": "et",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {"enne_et": "Teenused ja nupud on pildid, seega Google ei näe, et teete näiteks pidureid või käigukasti.", "enne_ru": "Услуги и кнопки сделаны картинками, поэтому Google не видит, что вы делаете, например, тормоза или коробку передач.", "uus_et": "Kõik teenused on tekstina ja rühmadesse jagatud – Google leiab need ja klient näeb kohe, mida teete.", "uus_ru": "Все услуги написаны текстом и разделены на группы — Google их находит, а клиент сразу видит, что вы делаете."},
+    {"enne_et": "Leht ei kohandu telefoni ekraanile.", "enne_ru": "Сайт не подстраивается под экран телефона.", "uus_et": "Leht on mugav telefonis ja nupp „Helista“ on alati käepärast.", "uus_ru": "Сайт удобен на телефоне, а кнопка «Позвонить» всегда под рукой."},
+    {"enne_et": "Google’i otsingus on lehe kirjeldus „Veralla“.", "enne_ru": "В поиске Google у сайта описание «Veralla».", "uus_et": "Selge pealkiri ja kirjeldus otsingu jaoks: autoremont ja hooldus Tallinnas.", "uus_ru": "Понятный заголовок и описание для поиска: ремонт и обслуживание авто в Таллине."},
+    {"uus_et": "Eesti ja vene keel ühe nupuga, aadress, lahtiolekuajad ja kaart.", "uus_ru": "Эстонский и русский одним нажатием, адрес, часы работы и карта."}
+  ],
+  "pildid": [
+    {"fail": "uus/pilt-1.jpg", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261220_211546_887c3a51-468d-4177-bbde-99c2d3682f78.png"},
+    {"fail": "uus/pilt-2.jpg", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261220_211547_d1f54c11-86e3-4b46-8e5e-76310c261c4c.png"}
+  ]
+}
