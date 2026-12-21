@@ -57,9 +57,9 @@ h1{font:500 clamp(40px,6.2vw,78px)/1.03 Spectral,Georgia,serif;letter-spacing:-.
 .new h2{color:var(--violet)}
 .frame{display:block;position:relative;text-decoration:none;color:inherit;background:var(--white);border-radius:18px;overflow:hidden}
 .old .frame{border:1px solid var(--line);box-shadow:0 8px 24px #1d18300f}
-.new .frame{overflow:visible;isolation:isolate;border-radius:20px}
-.new .frame::before,.new .frame::after{content:"";position:absolute;z-index:-1;inset:-3px;border-radius:23px;background:conic-gradient(from var(--a),#3a2b68,#b9a6ff,#f6f1ea,#cdb78e,#3a2b68);animation:spin 16s linear infinite}
-.new .frame::after{inset:-16px;filter:blur(34px);opacity:.42}
+.halo{position:relative;overflow:visible;isolation:isolate;border-radius:20px}
+.halo::before,.halo::after{content:"";position:absolute;z-index:-1;inset:-3px;border-radius:23px;background:conic-gradient(from var(--a),#3a2b68,#b9a6ff,#f6f1ea,#cdb78e,#3a2b68);animation:spin 16s linear infinite}
+.halo::after{inset:-16px;filter:blur(34px);opacity:.42}
 .inner{display:block;background:var(--white);border-radius:18px;overflow:hidden}
 .bar{display:flex;gap:6px;padding:11px 14px;border-bottom:1px solid var(--line);background:#fcfbfe}
 .bar i{width:9px;height:9px;border-radius:50%;background:#dcd7e6}
@@ -68,13 +68,59 @@ h1{font:500 clamp(40px,6.2vw,78px)/1.03 Spectral,Georgia,serif;letter-spacing:-.
 .frame.err .shot{display:none}.frame.err .miss{display:grid}
 .open{position:absolute;right:16px;bottom:16px;background:linear-gradient(180deg,var(--plum2),var(--plum));color:var(--white);border-radius:12px;padding:9px 16px;font-size:14px;font-weight:600;box-shadow:0 10px 24px #14213d40}
 .phone .pair{grid-template-columns:repeat(2,minmax(0,280px));justify-content:center;align-items:start;gap:56px}
-.phone .frame{border-radius:36px}.phone .new .frame::before{border-radius:39px}.phone .new .frame::after{border-radius:44px}
+.phone .frame{border-radius:36px}.phone .halo::before{border-radius:39px}.phone .halo::after{border-radius:44px}
 .phone .inner,.phone .old .frame{border-radius:34px}
 .phone .inner{padding:9px;background:#1d1830}
 .phone .old .frame{padding:9px;background:#d3cfdd}
 .phone .bar,.phone .open{display:none}
 .phone .shot,.phone .miss{aspect-ratio:390/844;border-radius:26px}
 @keyframes spin{to{--a:360deg}}
+
+.facts{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px 0;margin-top:30px;color:var(--steel);font-size:15px}
+.facts li{padding:0 18px}.facts li:first-child{padding-left:0}
+.facts li+li{border-left:1px solid #cdb78e}
+
+.ba{max-width:1040px;margin:0 auto;background:var(--white)}
+.ba-in{display:block;background:var(--white);border-radius:18px;overflow:hidden}
+.ba-stage{position:relative;overflow:hidden;--p:50%}
+.ba-stage img{display:block;width:100%;height:auto;aspect-ratio:1280/800;object-fit:cover;object-position:top;background:#efedf4;user-select:none;-webkit-user-drag:none}
+.ba-old{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba-old img{height:100%}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px #261c4526,0 0 18px #261c4540;pointer-events:none;z-index:2}
+.ba-knob{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;border:3px solid #fff;background:linear-gradient(180deg,var(--plum2),var(--plum)) ;box-shadow:0 10px 26px #1d183066,inset 0 1px 0 #ffffff30}
+.ba-knob::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/24px no-repeat}
+.ba-tag{position:absolute;top:14px;z-index:3;padding:7px 13px;border-radius:10px;font-size:13px;font-weight:600;color:#fff;pointer-events:none;transition:opacity .2s}
+.ba-tag.l{left:14px;background:#1d1830b8;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ba-tag.r{right:14px;background:linear-gradient(180deg,var(--plum2),var(--plum));box-shadow:inset 0 1px 0 #ffffff26}
+.ba.hide-l .ba-tag.l,.ba.hide-r .ba-tag.r{opacity:0}
+.ba-range{position:absolute;inset:0;z-index:4;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;-webkit-appearance:none;appearance:none}
+.ba:focus-within .ba-knob{outline:3px solid var(--gold);outline-offset:3px}
+.ba.glide .ba-old{transition:clip-path .45s cubic-bezier(.2,.7,.2,1)}
+.ba.glide .ba-line{transition:left .45s cubic-bezier(.2,.7,.2,1)}
+.ba .miss{position:absolute;inset:0;z-index:5}
+.ba.err .miss{display:grid}.ba.err .ba-line,.ba.err .ba-tag,.ba.err .ba-range{display:none}
+.ba-foot{max-width:1040px;margin:22px auto 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.seg{display:inline-flex;background:#ffffffcc;border:1px solid var(--line);border-radius:14px;padding:4px}
+.seg button{font:600 14px Montserrat,sans-serif;border:0;background:none;color:var(--steel);padding:10px 18px;border-radius:10px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed=true]{background:#efeaf8;color:var(--plum)}
+.src{color:var(--steel);font-size:14px}
+.src a{color:var(--plum);text-underline-offset:3px}
+.phone .ba{max-width:340px}
+.phone .ba-in{border-radius:36px;padding:9px;background:#1d1830}
+.phone .ba-stage{border-radius:27px}
+.phone .ba-stage img{aspect-ratio:390/844}
+.phone .ba-tag{top:10px;font-size:12px;padding:6px 10px}.phone .ba-tag.l{left:10px}.phone .ba-tag.r{right:10px}
+
+.incl{list-style:none;padding:0;margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px 28px;font-size:15px}
+.incl li{position:relative;padding-left:28px}
+.incl li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:8px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;counter-reset:st;border-top:1px solid var(--line)}
+.steps li{counter-increment:st;padding:28px 32px 6px 0}
+.steps li+li{padding-left:32px;border-left:1px solid var(--line)}
+.steps li::before{content:counter(st);display:block;font:500 54px/1 Spectral,Georgia,serif;color:transparent;-webkit-text-stroke:1.2px var(--gold);margin-bottom:16px}
+.steps b{display:block;font-size:19px;font-weight:600;margin-bottom:6px}
+.steps p{color:var(--steel)}
 
 .sec{padding:84px 0}
 .sec.tight{padding-top:0}
@@ -114,7 +160,7 @@ footer p+p{margin-top:8px}
  .tagline{display:none}
  .pair{grid-template-columns:minmax(0,1fr);gap:34px}
  .phone .pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
- .phone .frame,.phone .inner,.phone .old .frame{border-radius:24px}.phone .new .frame::before{border-radius:27px}
+ .phone .frame,.phone .inner,.phone .old .frame{border-radius:24px}.phone .halo::before{border-radius:27px}
  .phone .inner,.phone .old .frame{padding:5px}.phone .shot,.phone .miss{border-radius:19px}
  .phone .side h2 small{display:none}
  .sec{padding:64px 0}
@@ -125,8 +171,14 @@ footer p+p{margin-top:8px}
  .chg.solo .was{display:none}
  .price+.price{border-left:0;border-top:1px solid var(--line)}
  .cta{grid-template-columns:minmax(0,1fr);padding:34px 26px;border-radius:24px}
+ .facts{flex-direction:column}.facts li,.facts li:first-child{padding:0}.facts li+li{border-left:0}
+ .ba-tag{top:10px;font-size:12px;padding:6px 10px}.ba-tag.l{left:10px}.ba-tag.r{right:10px}
+ .ba-knob{width:44px;height:44px;margin:-22px 0 0 -22px}
+ .phone .ba{max-width:290px}
+ .ba-foot{flex-direction:column;align-items:stretch}.seg{display:flex}.seg button{flex:1;padding:10px 8px}
+ .steps{grid-template-columns:minmax(0,1fr)}.steps li,.steps li+li{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}
 }
-@media(prefers-reduced-motion:reduce){.new .frame::before,.new .frame::after{animation:none}.btn{transition:none}}
+@media(prefers-reduced-motion:reduce){.halo::before,.halo::after{animation:none}.btn{transition:none}.ba.glide .ba-old,.ba.glide .ba-line{transition:none}}
 %%EXTRA_CSS%%</style>
 </head>
 <body>
@@ -141,15 +193,12 @@ footer p+p{margin-top:8px}
 <h1><span class="et">Kuidas võiks teie koduleht välja näha</span><span class="ru">Каким мог бы быть ваш сайт</span></h1>
 %%LEAD%%
 <div class="btns"><a class="btn main" id="openNew" href="uus/"><span class="et">Ava uus kujundus</span><span class="ru">Открыть новый дизайн</span></a><a class="btn" id="mail" href="mailto:%%KONTAKT%%"><span class="et">Kirjutage meile</span><span class="ru">Написать нам</span></a></div>
+<ul class="facts"><li>Gradiart OÜ, Tallinn</li><li><span class="et">Kodulehed eesti, vene ja teistes keeltes</span><span class="ru">Сайты на эстонском, русском и других языках</span></li><li><span class="et">Kõik käib kirja teel, kohtumisi pole vaja</span><span class="ru">Всё по переписке, встречи не нужны</span></li></ul>
 </div></section>
 
 <section class="stage"><div class="aura" aria-hidden="true"></div><div class="wrap" id="cmp">
 <div class="views"><div class="tabs" role="group" aria-label="Vaade / Вид"><button type="button" data-v="pc" aria-pressed="true"><span class="et">Arvutis</span><span class="ru">На компьютере</span></button><button type="button" data-v="phone" aria-pressed="false"><span class="et">Telefonis</span><span class="ru">На телефоне</span></button></div></div>
-<div class="pair">
-%%PRAEGU%%
-<div class="side new"><h2><span class="et">Meie ettepanek</span><span class="ru">Наше предложение</span> <small>Gradiart</small></h2>
-<a class="frame" id="openNew2" href="uus/"><span class="inner"><span class="bar"><i></i><i></i><i></i></span><img class="shot" data-pc="uus-arvuti.jpg" data-phone="uus-telefon.jpg" src="uus-arvuti.jpg" alt=""><span class="miss"><span><span class="et">Ekraanipilt valmib mõne minuti jooksul.</span><span class="ru">Снимок экрана появится через несколько минут.</span></span></span></span><span class="open"><span class="et">Ava uus kujundus</span><span class="ru">Открыть</span></span></a></div>
-</div>
+%%VORDLUS%%
 </div></section>
 
 <section class="sec"><div class="wrap">
@@ -165,7 +214,13 @@ footer p+p{margin-top:8px}
 <div class="prices">
 %%HINNAD%%
 </div>
-<p class="note"><span class="et">Näidis on tasuta ega kohusta teid millekski. Täpne hind sõltub sisust ja soovidest.</span><span class="ru">Пример бесплатный и ни к чему вас не обязывает. Точная цена зависит от содержания и пожеланий.</span></p>
+<ul class="incl"><li><span class="et">Kujundus teie firma jaoks</span><span class="ru">Дизайн под вашу фирму</span></li><li><span class="et">WordPressi koduleht, mugav telefonis ja arvutis</span><span class="ru">Сайт на WordPress, удобный на телефоне и компьютере</span></li><li><span class="et">Kontaktivorm</span><span class="ru">Контактная форма</span></li><li><span class="et">Põhiline SEO seadistus Google’i jaoks</span><span class="ru">Базовая настройка SEO для Google</span></li><li><span class="et">Kontroll enne avaldamist</span><span class="ru">Проверка перед запуском</span></li></ul>
+<p class="note"><span class="et">Domeen, majutus ja tasulised lisamoodulid lisanduvad eraldi. Näidis on tasuta ega kohusta teid millekski.</span><span class="ru">Домен, хостинг и платные модули оплачиваются отдельно. Пример бесплатный и ни к чему вас не обязывает.</span></p>
+</div></section>
+
+<section class="sec tight"><div class="wrap">
+<h3><span class="et">Kuidas edasi</span><span class="ru">Что дальше</span></h3>
+<ol class="steps"><li><b><span class="et">Vastate kirjale</span><span class="ru">Вы отвечаете на письмо</span></b><p><span class="et">Kirjutage, mis meeldib ja mida soovite muuta.</span><span class="ru">Напишите, что нравится и что хотите изменить.</span></p></li><li><b><span class="et">Kohandame näidise</span><span class="ru">Дорабатываем пример</span></b><p><span class="et">Lisame teie tekstid ja fotod ning lepime kokku hinna.</span><span class="ru">Добавляем ваши тексты и фото, согласуем цену.</span></p></li><li><b><span class="et">Koduleht läheb üles</span><span class="ru">Запускаем сайт</span></b><p><span class="et">Paneme kodulehe teie domeenile ja kontrollime enne avaldamist kõik üle.</span><span class="ru">Ставим сайт на ваш домен и всё проверяем перед публикацией.</span></p></li></ol>
 </div></section>
 
 <section class="sec tight"><div class="wrap">
@@ -186,13 +241,24 @@ footer p+p{margin-top:8px}
 {
 const d=document,root=d.documentElement,subj={et:%%SUBJ_ET%%,ru:%%SUBJ_RU%%};
 const setL=l=>{root.lang=l;d.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));
- for(const id of['openNew','openNew2'])d.getElementById(id).href='uus/'+(l==='ru'?'#ru':'');
- for(const id of['mail','mail2'])d.getElementById(id).href='mailto:%%KONTAKT%%?subject='+encodeURIComponent(subj[l])};
+ for(const id of['openNew','openNew2']){const e=d.getElementById(id);if(e)e.href='uus/'+(l==='ru'?'#ru':'')}
+ for(const id of['mail','mail2'])d.getElementById(id).href='mailto:%%KONTAKT%%?subject='+encodeURIComponent(subj[l]);
+ d.querySelectorAll('[data-label-et]').forEach(e=>e.setAttribute('aria-label',l==='ru'?e.dataset.labelRu:e.dataset.labelEt))};
 d.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{setL(b.dataset.l);history.replaceState(null,'',b.dataset.l==='ru'?'#ru':'#et')});
 setL(location.hash==='#ru'?'ru':location.hash==='#et'?'et':root.lang);
+const box=i=>i.closest('.ba')||i.closest('.frame');
 const shots=[...d.querySelectorAll('.shot')];
-shots.forEach(i=>{const f=i.closest('.frame');i.onerror=()=>f.classList.add('err');i.onload=()=>f.classList.remove('err');if(i.complete&&!i.naturalWidth)f.classList.add('err')});
-d.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{const v=b.dataset.v;d.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));d.getElementById('cmp').classList.toggle('phone',v==='phone');shots.forEach(i=>{i.closest('.frame').classList.remove('err');i.src=i.dataset[v]})});
+shots.forEach(i=>{const f=box(i);i.onerror=()=>f.classList.add('err');if(i.complete&&!i.naturalWidth)f.classList.add('err')});
+d.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{const v=b.dataset.v;d.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));d.getElementById('cmp').classList.toggle('phone',v==='phone');shots.forEach(i=>{box(i).classList.remove('err');i.src=i.dataset[v]})});
+if(matchMedia('(max-width:820px)').matches){const t=d.querySelector('.tabs button[data-v=phone]');if(t)t.click()}
+const ba=d.getElementById('ba');
+if(ba){const st=ba.querySelector('.ba-stage'),r=ba.querySelector('.ba-range'),seg=[...d.querySelectorAll('.seg button')];
+ const set=v=>{v=Math.max(0,Math.min(100,Math.round(+v)));st.style.setProperty('--p',v+'%');r.value=v;ba.classList.toggle('hide-l',v<8);ba.classList.toggle('hide-r',v>92);seg.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.to===v)))};
+ const glide=v=>{ba.classList.add('glide');set(v);clearTimeout(ba._t);ba._t=setTimeout(()=>ba.classList.remove('glide'),480)};
+ r.addEventListener('input',()=>{ba.classList.remove('glide');set(r.value)});
+ seg.forEach(b=>b.onclick=()=>glide(b.dataset.to));
+ set(50);
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();setTimeout(()=>glide(28),300);setTimeout(()=>glide(72),900);setTimeout(()=>glide(50),1500)}},{threshold:.55});io.observe(ba)}}
 }
 </script>
 </body>

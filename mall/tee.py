@@ -38,6 +38,30 @@ def kaks(et, ru):
     return f'<span class="et">{e(et)}</span><span class="ru">{e(ru)}</span>'
 
 
+MISS = ('<span class="miss"><span><span class="et">Ekraanipilt valmib mõne minuti jooksul.</span>'
+        '<span class="ru">Снимок экрана появится через несколько минут.</span></span></span>')
+UUS_POOL = ('<div class="side new"><h2><span class="et">Meie ettepanek</span><span class="ru">Наше предложение</span> <small>Gradiart</small></h2>\n'
+            '<a class="frame halo" id="openNew2" href="uus/"><span class="inner"><span class="bar"><i></i><i></i><i></i></span>'
+            '<img class="shot" data-pc="uus-arvuti.jpg" data-phone="uus-telefon.jpg" src="uus-arvuti.jpg" alt="">' + MISS + '</span>'
+            '<span class="open"><span class="et">Ava uus kujundus</span><span class="ru">Открыть</span></span></a></div>')
+LIUGUR = ('<div class="ba halo" id="ba"><div class="ba-in"><span class="bar"><i></i><i></i><i></i></span><div class="ba-stage">'
+          '<img class="shot" data-pc="uus-arvuti.jpg" data-phone="uus-telefon.jpg" src="uus-arvuti.jpg" alt="" draggable="false">'
+          '<div class="ba-old"><img class="shot" data-pc="enne-arvuti.jpg" data-phone="enne-telefon.jpg" src="enne-arvuti.jpg" alt="" draggable="false"></div>'
+          '<span class="ba-tag l"><span class="et">Praegu</span><span class="ru">Сейчас</span></span>'
+          '<span class="ba-tag r"><span class="et">Meie ettepanek</span><span class="ru">Наше предложение</span></span>'
+          '<span class="ba-line" aria-hidden="true"><span class="ba-knob"></span></span>'
+          '<input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Võrdle praegust ja uut kujundust" '
+          'data-label-et="Võrdle praegust ja uut kujundust" data-label-ru="Сравнить нынешний и новый дизайн">' + MISS +
+          '</div></div></div>\n'
+          '<div class="ba-foot"><div class="seg" role="group" aria-label="Vaade"><button type="button" data-to="100">'
+          '<span class="et">Praegu</span><span class="ru">Сейчас</span></button><button type="button" data-to="50">'
+          '<span class="et">Võrdle</span><span class="ru">Сравнить</span></button><button type="button" data-to="0">'
+          '<span class="et">Uus</span><span class="ru">Новый</span></button></div>'
+          '<p class="src"><span class="et">Praegu: </span><span class="ru">Сейчас: </span><a href="%%URL%%" target="_blank" '
+          'rel="noopener nofollow">%%DOMEEN%%</a>, %%KUUPAEV%%</p>'
+          '<a class="btn main" id="openNew2" href="uus/"><span class="et">Ava uus kujundus</span><span class="ru">Открыть новый дизайн</span></a></div>')
+
+
 def https(u):
     return u if isinstance(u, str) and u.startswith("https://") else ""
 
@@ -82,6 +106,7 @@ def main(kaust):
                   f'<small>{e(info["kuupaev"])}{allikas}</small></h2>\n'
                   f'<div class="nosite"><strong>{kaks("Oma kodulehte pole", "Своего сайта нет")}</strong>'
                   + (f"<ul>{punktid}</ul>" if punktid else "") + link + '</div></div>')
+        vordlus = '<div class="pair">' + praegu + '\n' + UUS_POOL + '</div>'
         allikas_et = f"Praegune olukord on kirjeldatud avalike andmete põhjal {e(info['kuupaev'])}."
         allikas_ru = f"Нынешнее положение описано по открытым данным на {e(info['kuupaev'])}."
         extra_css = NOSITE_CSS
@@ -94,12 +119,13 @@ def main(kaust):
                   '<img class="shot" data-pc="enne-arvuti.jpg" data-phone="enne-telefon.jpg" src="enne-arvuti.jpg" alt="">'
                   '<span class="miss"><span><span class="et">Ekraanipilt valmib mõne minuti jooksul.</span><span class="ru">Снимок экрана появится '
                   'через несколько минут.</span></span></span></a></div>')
+        vordlus = LIUGUR
         allikas_et = "Praeguse kodulehe ekraanipilt on tehtud %%KUUPAEV%%."
         allikas_ru = "Снимок нынешнего сайта сделан %%KUUPAEV%%."
         extra_css = ""
     t = (pathlib.Path(__file__).parent / "vordlus.html").read_text(encoding="utf-8")
     # first the blocks that themselves hold placeholders, then the plain fields
-    for a, b in {"%%LEAD%%": lead, "%%PRAEGU%%": praegu, "%%ALLIKAS_ET%%": allikas_et,
+    for a, b in {"%%LEAD%%": lead, "%%VORDLUS%%": vordlus, "%%PRAEGU%%": praegu, "%%ALLIKAS_ET%%": allikas_et,
                  "%%ALLIKAS_RU%%": allikas_ru, "%%EXTRA_CSS%%": extra_css}.items():
         t = t.replace(a, b)
     asendus = {
