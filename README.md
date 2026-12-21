@@ -12,4 +12,4 @@ On every push to `main`, the GitHub Action downloads the images from `pildid[].u
 
 Live addresses: comparison `https://naidis.gradiart.eu/<id>/` (Russian: add `#ru`), sample `https://naidis.gradiart.eu/<id>/uus/`.
 
-Rules: Gradiart is spelled «Gradiart». No invented reviews, prices, numbers or awards. Prices only from gradiart.eu (one-page two-language site from 290 €, WordPress site from 690 €).
+Rules: Gradiart is spelled «Gradiart». No invented reviews, prices, numbers or awards. Prices only from https://gradiart.eu/hinnad/: one-page site from 390 € (1 language), company site up to 4 pages from 690 € (1 language), each extra language +140 €. Never write 290 €.

@@ -13,9 +13,11 @@ import html, json, pathlib, sys
 
 NOUTUD = ["id", "firma", "kuupaev", "muutused", "kontakt"]
 NOUTUD_SAIDIGA = ["url", "domeen"]
+# Hinnad nagu https://gradiart.eu/hinnad/ (muuda siin, kui saidi hinnad muutuvad)
 HINNAD = [
-    {"et": "Ühelehekülgne koduleht kahes keeles", "ru": "Одностраничный сайт на двух языках", "hind_et": "alates 290 €", "hind_ru": "от 290 €"},
-    {"et": "WordPressi koduleht", "ru": "Сайт на WordPress", "hind_et": "alates 690 €", "hind_ru": "от 690 €"},
+    {"et": "Koduleht ühel lehel, 1 keel", "ru": "Сайт на одной странице, 1 язык", "hind_et": "alates 390 €", "hind_ru": "от 390 €"},
+    {"et": "Koduleht kuni 4 lehega, 1 keel", "ru": "Сайт до 4 страниц, 1 язык", "hind_et": "alates 690 €", "hind_ru": "от 690 €"},
+    {"et": "Iga lisakeel", "ru": "Каждый дополнительный язык", "hind_et": "+140 €", "hind_ru": "+140 €"},
 ]
 NOSITE_CSS = (
     ".nosite{display:grid;align-content:center;gap:14px;aspect-ratio:1280/800;padding:34px;background:#ffffffb3;"
