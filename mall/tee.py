@@ -20,11 +20,11 @@ HINNAD = [
     {"et": "Iga lisakeel", "ru": "Каждый дополнительный язык", "hind_et": "+140 €", "hind_ru": "+140 €"},
 ]
 NOSITE_CSS = (
-    ".nosite{display:grid;align-content:center;gap:14px;aspect-ratio:1280/800;padding:34px;background:#ffffff0d;"
-    "border:1.5px dashed #ffffff40;border-radius:18px;color:#cfc8e6}\n"
-    ".nosite strong{font:500 clamp(26px,2.8vw,36px)/1.12 Spectral,Georgia,serif;color:#fff}\n"
+    ".nosite{display:grid;align-content:center;gap:14px;aspect-ratio:1280/800;padding:34px;background:#fff;"
+    "border:1.5px dashed #cfc7e2;border-radius:18px;color:var(--steel);box-shadow:0 24px 60px #0a061a40}\n"
+    ".nosite strong{font:500 clamp(26px,2.8vw,36px)/1.12 Spectral,Georgia,serif;color:var(--ink)}\n"
     ".nosite ul{margin:0;padding-left:20px;display:grid;gap:6px}\n"
-    ".nosite a{color:#e6dcff;font-weight:600}\n"
+    ".nosite a{color:var(--violet);font-weight:600}\n"
     ".phone .nosite{aspect-ratio:390/844;border-radius:34px;padding:22px;font-size:15px}\n"
     "@media(max-width:820px){.phone .nosite{border-radius:24px;padding:14px;font-size:13px;gap:8px}.phone .nosite strong{font-size:20px}}\n"
 )
