@@ -2,14 +2,29 @@
 """Ehitab võrdluslehe sait/<id>/index.html failist sait/<id>/info.json.
 
 Kasutus: python3 mall/tee.py sait/<id>
+
+Kaks juhtumit:
+- firmal on koduleht (url, domeen) — vasakul ekraanipildid praegusest lehest;
+- firmal kodulehte pole ("ilma_saidita": true) — vasakul kaart «Kodulehte pole»
+  (praegu_et / praegu_ru — mida klient praegu näeb; kaart — avalik https-link firma
+  kaardile, nt Google'i kaart või Facebooki leht; kaart_nimi_et / kaart_nimi_ru — selle nimi).
 """
 import html, json, pathlib, sys
 
-NOUTUD = ["id", "firma", "url", "domeen", "kuupaev", "muutused", "kontakt"]
+NOUTUD = ["id", "firma", "kuupaev", "muutused", "kontakt"]
+NOUTUD_SAIDIGA = ["url", "domeen"]
 HINNAD = [
     {"et": "Ühelehekülgne koduleht kahes keeles", "ru": "Одностраничный сайт на двух языках", "hind_et": "alates 290 €", "hind_ru": "от 290 €"},
     {"et": "WordPressi koduleht", "ru": "Сайт на WordPress", "hind_et": "alates 690 €", "hind_ru": "от 690 €"},
 ]
+NOSITE_CSS = (
+    ".nosite{display:grid;align-content:center;gap:14px;aspect-ratio:1280/800;padding:34px;background:var(--card);"
+    "border:1px dashed var(--line);border-radius:16px;color:var(--mut)}\n"
+    ".nosite strong{font:500 clamp(24px,2.6vw,32px)/1.15 Spectral,serif;color:var(--txt)}\n"
+    ".nosite ul{margin:0;padding-left:20px;display:grid;gap:6px}\n"
+    ".nosite a{color:var(--acc);font-weight:600}\n"
+    ".phone .nosite{aspect-ratio:390/844;width:min(300px,100%);margin:auto;border-radius:34px;padding:26px}\n"
+)
 
 
 def e(s):
@@ -20,10 +35,15 @@ def kaks(et, ru):
     return f'<span class="et">{e(et)}</span><span class="ru">{e(ru)}</span>'
 
 
+def https(u):
+    return u if isinstance(u, str) and u.startswith("https://") else ""
+
+
 def main(kaust):
     k = pathlib.Path(kaust)
     info = json.loads((k / "info.json").read_text(encoding="utf-8"))
-    puudu = [v for v in NOUTUD if not info.get(v)]
+    nosite = info.get("ilma_saidita") is True
+    puudu = [v for v in NOUTUD + ([] if nosite else NOUTUD_SAIDIGA) if not info.get(v)]
     if puudu:
         sys.exit("info.json: puudu " + ", ".join(puudu))
     if info["id"] != k.name:
@@ -43,12 +63,47 @@ def main(kaust):
         for h in info.get("hinnad") or HINNAD
     )
     firma = info["firma"]
+    if nosite:
+        kaart = https(info.get("kaart"))
+        nimi_et = info.get("kaart_nimi_et") or info.get("kaart_nimi") or ""
+        nimi_ru = info.get("kaart_nimi_ru") or nimi_et
+        allikas = f" · {kaks(nimi_et, nimi_ru)}" if nimi_et else ""
+        lead = ('<p class="lead"><span class="et">Märkasime, et teil pole veel oma kodulehte. Tegime omal algatusel näidise, '
+                'kuidas teie koduleht võiks välja näha. Allpool on võrdlus: kuidas on praegu ja mida pakume.</span>'
+                '<span class="ru">Мы заметили, что у вас пока нет своего сайта, и по своей инициативе сделали пример, '
+                'каким он мог бы быть. Ниже сравнение: как сейчас и что мы предлагаем.</span></p>')
+        punktid = "".join(f"<li>{kaks(a, b)}</li>" for a, b in zip(info.get("praegu_et") or [], info.get("praegu_ru") or []))
+        link = (f'<a href="{e(kaart)}" target="_blank" rel="noopener nofollow">'
+                f'{kaks("Vaata, mida klient praegu näeb →", "Посмотреть, что клиент видит сейчас →")}</a>') if kaart else ""
+        praegu = (f'<div class="side"><h2><span class="et">Praegu</span><span class="ru">Сейчас</span> '
+                  f'<small>{e(info["kuupaev"])}{allikas}</small></h2>\n'
+                  f'<div class="nosite"><strong>{kaks("Oma kodulehte pole", "Своего сайта нет")}</strong>'
+                  + (f"<ul>{punktid}</ul>" if punktid else "") + link + '</div></div>')
+        allikas_et = f"Praegune olukord on kirjeldatud avalike andmete põhjal {e(info['kuupaev'])}."
+        allikas_ru = f"Нынешнее положение описано по открытым данным на {e(info['kuupaev'])}."
+        extra_css = NOSITE_CSS
+    else:
+        lead = ('<p class="lead"><span class="et">Vaatasime teie praegust kodulehte %%DOMEEN%% ja tegime omal algatusel uue avalehe näidise. '
+                'Allpool on võrdlus: kuidas on praegu ja mida pakume.</span><span class="ru">Мы посмотрели ваш сайт %%DOMEEN%% и по своей '
+                'инициативе сделали пример новой главной страницы. Ниже сравнение: как сейчас и что мы предлагаем.</span></p>')
+        praegu = ('<div class="side"><h2><span class="et">Praegu</span><span class="ru">Сейчас</span> <small>%%DOMEEN%% · %%KUUPAEV%%</small></h2>\n'
+                  '<a class="frame" href="%%URL%%" target="_blank" rel="noopener nofollow"><div class="dots"><i></i><i></i><i></i></div>'
+                  '<img class="shot" data-pc="enne-arvuti.jpg" data-phone="enne-telefon.jpg" src="enne-arvuti.jpg" alt="">'
+                  '<div class="miss"><span><span class="et">Ekraanipilt valmib mõne minuti jooksul.</span><span class="ru">Снимок экрана появится '
+                  'через несколько минут.</span></span></div></a></div>')
+        allikas_et = "Praeguse kodulehe ekraanipilt on tehtud %%KUUPAEV%%."
+        allikas_ru = "Снимок нынешнего сайта сделан %%KUUPAEV%%."
+        extra_css = ""
     t = (pathlib.Path(__file__).parent / "vordlus.html").read_text(encoding="utf-8")
+    # first the blocks that themselves hold placeholders, then the plain fields
+    for a, b in {"%%LEAD%%": lead, "%%PRAEGU%%": praegu, "%%ALLIKAS_ET%%": allikas_et,
+                 "%%ALLIKAS_RU%%": allikas_ru, "%%EXTRA_CSS%%": extra_css}.items():
+        t = t.replace(a, b)
     asendus = {
         "%%KEEL%%": "ru" if info.get("keel") == "ru" else "et",
         "%%FIRMA%%": e(firma),
-        "%%DOMEEN%%": e(info["domeen"]),
-        "%%URL%%": e(info["url"]),
+        "%%DOMEEN%%": e(info.get("domeen") or ""),
+        "%%URL%%": e(info.get("url") or ""),
         "%%KUUPAEV%%": e(info["kuupaev"]),
         "%%KONTAKT%%": e(info["kontakt"]),
         "%%MUUTUSED%%": "\n".join(read),

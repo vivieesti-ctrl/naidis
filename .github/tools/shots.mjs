@@ -5,6 +5,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { pathToFileURL } from 'node:url';
+import { spawnSync } from 'node:child_process';
+
+const MAX_VIDEO = 40 * 1024 * 1024;
 
 const root = path.resolve(process.argv[2] || 'sait');
 const dirs = fs.readdirSync(root, { withFileTypes: true })
@@ -46,6 +49,23 @@ for (const dir of dirs) {
       console.log('pilt', path.relative(root, f));
     } catch (e) { console.log('pildi viga', p.url, e.message); }
   }
+  // Video esimesel ekraanil (ainult kui omanik selle tellis): laadib, pakib väikeseks (H.264, ilma helita).
+  const v = info.video;
+  if (v && v.url && /^uus\/[a-z0-9-]+\.mp4$/.test(v.fail || '') && !fs.existsSync(path.join(dir, v.fail))) {
+    const f = path.join(dir, v.fail), tmp = f + '.allalaetud';
+    try {
+      const r = await fetch(v.url);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const buf = Buffer.from(await r.arrayBuffer());
+      if (buf.length > MAX_VIDEO) throw new Error('liiga suur: ' + buf.length);
+      fs.writeFileSync(tmp, buf);
+      const ff = spawnSync('ffmpeg', ['-y', '-v', 'error', '-i', tmp, '-an', '-t', '12', '-vf', 'scale=1280:-2', '-c:v', 'libx264',
+        '-preset', 'veryfast', '-crf', '28', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', f], { stdio: 'inherit' });
+      if (ff.status !== 0 || !fs.existsSync(f)) { fs.rmSync(f, { force: true }); fs.renameSync(tmp, f); }
+      console.log('video', path.relative(root, f), fs.statSync(f).size);
+    } catch (e) { console.log('video viga', v.url, e.message); }
+    finally { fs.rmSync(tmp, { force: true }); }
+  }
   if (info.url && !fs.existsSync(path.join(dir, 'enne-arvuti.jpg'))) {
     await shot(info.url, path.join(dir, 'enne-arvuti.jpg'), false);
     await shot(info.url, path.join(dir, 'enne-telefon.jpg'), true);
@@ -54,7 +74,7 @@ for (const dir of dirs) {
   if (fs.existsSync(uus)) {
     const h = crypto.createHash('sha1');
     h.update(fs.readFileSync(uus));
-    for (const f of fs.readdirSync(path.dirname(uus)).sort()) if (/\.(jpe?g|png|webp)$/i.test(f)) h.update(f + fs.statSync(path.join(path.dirname(uus), f)).size);
+    for (const f of fs.readdirSync(path.dirname(uus)).sort()) if (/\.(jpe?g|png|webp|mp4)$/i.test(f)) h.update(f + fs.statSync(path.join(path.dirname(uus), f)).size);
     const hash = h.digest('hex'), hf = path.join(dir, 'uus.hash');
     if (!fs.existsSync(hf) || fs.readFileSync(hf, 'utf8').trim() !== hash || !fs.existsSync(path.join(dir, 'uus-arvuti.jpg'))) {
       const u = pathToFileURL(uus).href;

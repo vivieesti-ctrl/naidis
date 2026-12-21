@@ -72,7 +72,7 @@ h1 em{font-style:normal;background:var(--metal);-webkit-background-clip:text;bac
 footer{padding:34px 0 50px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
 footer p+p{margin-top:8px}
 @media(max-width:760px){.pair,.cta,.row{grid-template-columns:minmax(0,1fr)}.row .was{border-right:0;border-bottom:1px solid var(--line)}.hero{padding-top:40px}.cta{padding:26px}.pill{display:none}}
-</style>
+%%EXTRA_CSS%%</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -84,15 +84,14 @@ footer p+p{margin-top:8px}
 <section class="hero"><div class="wrap">
 <p class="kick"><span class="et">Firmale %%FIRMA%%</span><span class="ru">Для %%FIRMA%%</span></p>
 <h1><span class="et">Kuidas võiks teie koduleht <em>välja näha</em></span><span class="ru">Каким мог бы быть <em>ваш сайт</em></span></h1>
-<p class="lead"><span class="et">Vaatasime teie praegust kodulehte %%DOMEEN%% ja tegime omal algatusel uue avalehe näidise. Allpool on võrdlus: kuidas on praegu ja mida pakume.</span><span class="ru">Мы посмотрели ваш сайт %%DOMEEN%% и по своей инициативе сделали пример новой главной страницы. Ниже сравнение: как сейчас и что мы предлагаем.</span></p>
+%%LEAD%%
 <div class="btns"><a class="btn main" id="openNew" href="uus/"><span class="et">Ava uus kujundus</span><span class="ru">Открыть новый дизайн</span> →</a><a class="btn" id="mail" href="mailto:%%KONTAKT%%"><span class="et">Kirjutage meile</span><span class="ru">Написать нам</span></a></div>
 </div></section>
 
 <section class="cmp"><div class="wrap" id="cmp">
 <div class="tabs" role="group"><button type="button" data-v="pc" aria-pressed="true"><span class="et">Arvutis</span><span class="ru">Компьютер</span></button><button type="button" data-v="phone" aria-pressed="false"><span class="et">Telefonis</span><span class="ru">Телефон</span></button></div>
 <div class="pair">
-<div class="side"><h2><span class="et">Praegu</span><span class="ru">Сейчас</span> <small>%%DOMEEN%% · %%KUUPAEV%%</small></h2>
-<a class="frame" href="%%URL%%" target="_blank" rel="noopener nofollow"><div class="dots"><i></i><i></i><i></i></div><img class="shot" data-pc="enne-arvuti.jpg" data-phone="enne-telefon.jpg" src="enne-arvuti.jpg" alt=""><div class="miss"><span><span class="et">Ekraanipilt valmib mõne minuti jooksul.</span><span class="ru">Снимок экрана появится через несколько минут.</span></span></div></a></div>
+%%PRAEGU%%
 <div class="side new"><h2><span class="et">Meie ettepanek</span><span class="ru">Наше предложение</span> <small>Gradiart</small></h2>
 <a class="frame" id="openNew2" href="uus/"><div class="dots"><i></i><i></i><i></i></div><img class="shot" data-pc="uus-arvuti.jpg" data-phone="uus-telefon.jpg" src="uus-arvuti.jpg" alt=""><div class="miss"><span><span class="et">Ekraanipilt valmib mõne minuti jooksul.</span><span class="ru">Снимок экрана появится через несколько минут.</span></span></div><span class="open"><span class="et">Ava →</span><span class="ru">Открыть →</span></span></a></div>
 </div>
@@ -123,7 +122,7 @@ footer p+p{margin-top:8px}
 </div></section>
 
 <footer><div class="wrap">
-<p><span class="et">See leht on tehtud Gradiart OÜ omal algatusel ainult firmale %%FIRMA%%. See ei ole firma %%FIRMA%% ametlik leht ega seotud temaga. Praeguse kodulehe ekraanipilt on tehtud %%KUUPAEV%%. Uue kujunduse pildid on illustratiivsed.</span><span class="ru">Эта страница сделана Gradiart OÜ по собственной инициативе только для %%FIRMA%%. Это не официальная страница %%FIRMA%% и она с ней не связана. Снимок нынешнего сайта сделан %%KUUPAEV%%. Фото в новом дизайне иллюстративные.</span></p>
+<p><span class="et">See leht on tehtud Gradiart OÜ omal algatusel ainult firmale %%FIRMA%%. See ei ole firma %%FIRMA%% ametlik leht ega seotud temaga. %%ALLIKAS_ET%% Uue kujunduse pildid on illustratiivsed.</span><span class="ru">Эта страница сделана Gradiart OÜ по собственной инициативе только для %%FIRMA%%. Это не официальная страница %%FIRMA%% и она с ней не связана. %%ALLIKAS_RU%% Фото в новом дизайне иллюстративные.</span></p>
 <p><span class="et">Kui te ei soovi meilt rohkem kirju, vastake meie kirjale „Ei soovi“.</span><span class="ru">Если не хотите получать от нас письма, ответьте на наше письмо «Не писать».</span> · Gradiart OÜ · reg. 17643127 · gradiart.eu</p>
 </div></footer>
 
