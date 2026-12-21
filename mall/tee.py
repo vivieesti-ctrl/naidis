@@ -21,10 +21,10 @@ HINNAD = [
 ]
 NOSITE_CSS = (
     ".nosite{display:grid;align-content:center;gap:14px;aspect-ratio:1280/800;padding:34px;background:#ffffffb3;"
-    "border:1.5px dashed #b9c4da;border-radius:18px;color:var(--steel)}\n"
+    "border:1.5px dashed #cdc6dc;border-radius:18px;color:var(--steel)}\n"
     ".nosite strong{font:500 clamp(26px,2.8vw,36px)/1.12 Spectral,Georgia,serif;color:var(--ink)}\n"
     ".nosite ul{margin:0;padding-left:20px;display:grid;gap:6px}\n"
-    ".nosite a{color:var(--cobalt);font-weight:600}\n"
+    ".nosite a{color:var(--violet);font-weight:600}\n"
     ".phone .nosite{aspect-ratio:390/844;border-radius:34px;padding:22px;font-size:15px}\n"
     "@media(max-width:820px){.phone .nosite{border-radius:24px;padding:14px;font-size:13px;gap:8px}.phone .nosite strong{font-size:20px}}\n"
 )
