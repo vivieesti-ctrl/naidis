@@ -18,12 +18,13 @@ HINNAD = [
     {"et": "WordPressi koduleht", "ru": "Сайт на WordPress", "hind_et": "alates 690 €", "hind_ru": "от 690 €"},
 ]
 NOSITE_CSS = (
-    ".nosite{display:grid;align-content:center;gap:14px;aspect-ratio:1280/800;padding:34px;background:var(--card);"
-    "border:1px dashed var(--line);border-radius:16px;color:var(--mut)}\n"
-    ".nosite strong{font:500 clamp(24px,2.6vw,32px)/1.15 Spectral,serif;color:var(--txt)}\n"
+    ".nosite{display:grid;align-content:center;gap:14px;aspect-ratio:1280/800;padding:34px;background:#ffffffb3;"
+    "border:1.5px dashed #b9c4da;border-radius:18px;color:var(--steel)}\n"
+    ".nosite strong{font:500 clamp(26px,2.8vw,36px)/1.12 Spectral,Georgia,serif;color:var(--ink)}\n"
     ".nosite ul{margin:0;padding-left:20px;display:grid;gap:6px}\n"
-    ".nosite a{color:var(--acc);font-weight:600}\n"
-    ".phone .nosite{aspect-ratio:390/844;width:min(300px,100%);margin:auto;border-radius:34px;padding:26px}\n"
+    ".nosite a{color:var(--cobalt);font-weight:600}\n"
+    ".phone .nosite{aspect-ratio:390/844;border-radius:34px;padding:22px;font-size:15px}\n"
+    "@media(max-width:820px){.phone .nosite{border-radius:24px;padding:14px;font-size:13px;gap:8px}.phone .nosite strong{font-size:20px}}\n"
 )
 
 
@@ -52,12 +53,12 @@ def main(kaust):
         sys.exit("puudu uus/index.html (näidis)")
     read = []
     for m in info["muutused"]:
-        uus = f'<div class="now"><b>{kaks("Uues versioonis", "В новой версии")}</b>{kaks(m["uus_et"], m["uus_ru"])}</div>'
+        uus = f'<div class="now"><span class="tag">{kaks("Uues versioonis", "В новой версии")}</span>{kaks(m["uus_et"], m["uus_ru"])}</div>'
         if m.get("enne_et"):
-            was = f'<div class="was"><b>{kaks("Praegu", "Сейчас")}</b>{kaks(m["enne_et"], m["enne_ru"])}</div>'
-            read.append(f'<div class="row">{was}{uus}</div>')
+            was = f'<div class="was"><span class="tag">{kaks("Praegu", "Сейчас")}</span>{kaks(m["enne_et"], m["enne_ru"])}</div>'
+            read.append(f'<li class="chg">{was}{uus}</li>')
         else:
-            read.append(f'<div class="row solo">{uus}</div>')
+            read.append(f'<li class="chg solo"><div class="was"></div>{uus}</li>')
     hinnad = "\n".join(
         f'<div class="price"><p>{kaks(h["et"], h["ru"])}</p><strong>{kaks(h["hind_et"], h["hind_ru"])}</strong></div>'
         for h in info.get("hinnad") or HINNAD
@@ -67,15 +68,15 @@ def main(kaust):
         kaart = https(info.get("kaart"))
         nimi_et = info.get("kaart_nimi_et") or info.get("kaart_nimi") or ""
         nimi_ru = info.get("kaart_nimi_ru") or nimi_et
-        allikas = f" · {kaks(nimi_et, nimi_ru)}" if nimi_et else ""
+        allikas = f", {kaks(nimi_et, nimi_ru)}" if nimi_et else ""
         lead = ('<p class="lead"><span class="et">Märkasime, et teil pole veel oma kodulehte. Tegime omal algatusel näidise, '
                 'kuidas teie koduleht võiks välja näha. Allpool on võrdlus: kuidas on praegu ja mida pakume.</span>'
                 '<span class="ru">Мы заметили, что у вас пока нет своего сайта, и по своей инициативе сделали пример, '
                 'каким он мог бы быть. Ниже сравнение: как сейчас и что мы предлагаем.</span></p>')
         punktid = "".join(f"<li>{kaks(a, b)}</li>" for a, b in zip(info.get("praegu_et") or [], info.get("praegu_ru") or []))
         link = (f'<a href="{e(kaart)}" target="_blank" rel="noopener nofollow">'
-                f'{kaks("Vaata, mida klient praegu näeb →", "Посмотреть, что клиент видит сейчас →")}</a>') if kaart else ""
-        praegu = (f'<div class="side"><h2><span class="et">Praegu</span><span class="ru">Сейчас</span> '
+                f'{kaks("Vaata, mida klient praegu näeb", "Посмотреть, что клиент видит сейчас")}</a>') if kaart else ""
+        praegu = (f'<div class="side old"><h2><span class="et">Praegu</span><span class="ru">Сейчас</span> '
                   f'<small>{e(info["kuupaev"])}{allikas}</small></h2>\n'
                   f'<div class="nosite"><strong>{kaks("Oma kodulehte pole", "Своего сайта нет")}</strong>'
                   + (f"<ul>{punktid}</ul>" if punktid else "") + link + '</div></div>')
@@ -84,13 +85,13 @@ def main(kaust):
         extra_css = NOSITE_CSS
     else:
         lead = ('<p class="lead"><span class="et">Vaatasime teie praegust kodulehte %%DOMEEN%% ja tegime omal algatusel uue avalehe näidise. '
-                'Allpool on võrdlus: kuidas on praegu ja mida pakume.</span><span class="ru">Мы посмотрели ваш сайт %%DOMEEN%% и по своей '
-                'инициативе сделали пример новой главной страницы. Ниже сравнение: как сейчас и что мы предлагаем.</span></p>')
-        praegu = ('<div class="side"><h2><span class="et">Praegu</span><span class="ru">Сейчас</span> <small>%%DOMEEN%% · %%KUUPAEV%%</small></h2>\n'
-                  '<a class="frame" href="%%URL%%" target="_blank" rel="noopener nofollow"><div class="dots"><i></i><i></i><i></i></div>'
+                'Allpool näete, kuidas on praegu ja mida pakume.</span><span class="ru">Мы посмотрели ваш сайт %%DOMEEN%% и по своей '
+                'инициативе сделали пример новой главной страницы. Ниже видно, как сейчас и что мы предлагаем.</span></p>')
+        praegu = ('<div class="side old"><h2><span class="et">Praegu</span><span class="ru">Сейчас</span> <small>%%DOMEEN%%, %%KUUPAEV%%</small></h2>\n'
+                  '<a class="frame" href="%%URL%%" target="_blank" rel="noopener nofollow"><span class="bar"><i></i><i></i><i></i></span>'
                   '<img class="shot" data-pc="enne-arvuti.jpg" data-phone="enne-telefon.jpg" src="enne-arvuti.jpg" alt="">'
-                  '<div class="miss"><span><span class="et">Ekraanipilt valmib mõne minuti jooksul.</span><span class="ru">Снимок экрана появится '
-                  'через несколько минут.</span></span></div></a></div>')
+                  '<span class="miss"><span><span class="et">Ekraanipilt valmib mõne minuti jooksul.</span><span class="ru">Снимок экрана появится '
+                  'через несколько минут.</span></span></span></a></div>')
         allikas_et = "Praeguse kodulehe ekraanipilt on tehtud %%KUUPAEV%%."
         allikas_ru = "Снимок нынешнего сайта сделан %%KUUPAEV%%."
         extra_css = ""
