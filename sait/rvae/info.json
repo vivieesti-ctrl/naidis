@@ -1,0 +1,43 @@
+{
+  "domeen": "rvae.ee",
+  "firma": "Rahvusvahelise Autoveo Expert OÜ (RVAE)",
+  "id": "rvae",
+  "keel": "et",
+  "kontakt": "aleksandr@gradiart.eu",
+  "kuupaev": "22.12.2026",
+  "muutused": [
+    {
+      "enne_et": "Leht on tehtud kindla laiusega ega kohandu telefoni ekraanile.",
+      "enne_ru": "Сайт сделан фиксированной ширины и не подстраивается под экран телефона.",
+      "uus_et": "Leht on mugav telefonis ja nupp „Helista“ on alati käepärast.",
+      "uus_ru": "Сайт удобен на телефоне, а кнопка «Позвонить» всегда под рукой."
+    },
+    {
+      "enne_et": "Menüü ja teenuste nupud on pildid ning lehe pealkiri on lihtsalt „index“.",
+      "enne_ru": "Меню и кнопки услуг сделаны картинками, а заголовок страницы — просто «index».",
+      "uus_et": "Kõik teenused on tekstina ja lehel on selge pealkiri: autoremont ja diiselmootorid Põhja-Tallinnas.",
+      "uus_ru": "Все услуги написаны текстом, у сайта понятный заголовок: ремонт авто и дизельных двигателей в Пыхья-Таллинне."
+    },
+    {
+      "enne_et": "Lehe allosas on aasta 2012 ja pihustite remont on eraldi saidil.",
+      "enne_ru": "Внизу страницы стоит 2012 год, а ремонт форсунок вынесен на отдельный сайт.",
+      "uus_et": "Autoremont ja Common Rail pihustid ühel lehel, eesti ja vene keel ühe nupuga.",
+      "uus_ru": "Ремонт авто и форсунки Common Rail на одной странице, эстонский и русский одним нажатием."
+    },
+    {
+      "uus_et": "Aadress, lahtiolekuajad, telefonid ja e-post on kohe näha.",
+      "uus_ru": "Адрес, часы работы, телефоны и e-mail видны сразу."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_074559_a100baab-56f6-43e7-929e-04910eb8d730.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_074559_fba11889-690e-46ab-8484-f11ef1ee3077.png"
+    }
+  ],
+  "url": "https://www.rvae.ee/"
+}

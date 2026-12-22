@@ -1,0 +1,45 @@
+{
+  "domeen": "vene40juuksurid.eu",
+  "firma": "Juuksurisalong Vene 40",
+  "id": "vene40",
+  "keel": "et",
+  "kontakt": "aleksandr@gradiart.eu",
+  "kuupaev": "22.12.2026",
+  "muutused": [
+    {
+      "enne_et": "Leht avaneb ilma turvalise ühenduseta (http) ja brauser märgib selle „Ei ole turvaline“.",
+      "enne_ru": "Сайт открывается без защищённого соединения (http), и браузер помечает его «Не защищено».",
+      "uus_et": "Turvaline https-ühendus.",
+      "uus_ru": "Защищённое соединение https."
+    },
+    {
+      "enne_et": "Lehe kirjeldus otsingumootoritele on „website template provided by templatemo.com“ ja pealkiri lihtsalt „Juuksur“.",
+      "enne_ru": "Описание сайта для поисковиков — «website template provided by templatemo.com», а заголовок — просто «Juuksur».",
+      "uus_et": "Selge pealkiri ja kirjeldus otsingu jaoks: juuksur Tallinna vanalinnas, Vene 40.",
+      "uus_ru": "Понятный заголовок и описание для поиска: парикмахерская в Старом Таллинне, Vene 40."
+    },
+    {
+      "enne_et": "Teenindate ka vene keeles, kuid lehel on ainult eesti ja soome versioon.",
+      "enne_ru": "Вы обслуживаете и на русском, но на сайте есть только эстонская и финская версии.",
+      "uus_et": "Eesti ja vene keel ühe nupuga.",
+      "uus_ru": "Эстонский и русский одним нажатием."
+    },
+    {
+      "enne_et": "Lahtiolekuaegu lehel ei ole.",
+      "enne_ru": "Часов работы на сайте нет.",
+      "uus_et": "Lahtiolekuajad, teenused ja nupp „Helista“ on kohe näha ka telefonis.",
+      "uus_ru": "Часы работы, услуги и кнопка «Позвонить» видны сразу, и на телефоне тоже."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_074600_783b3887-7b1b-4f7d-b94a-80d06b87c447.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_074601_081a5b33-ebc5-4a34-ac42-0a2cb8b8a07b.png"
+    }
+  ],
+  "url": "http://vene40juuksurid.eu/"
+}

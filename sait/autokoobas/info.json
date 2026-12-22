@@ -1,0 +1,43 @@
+{
+  "domeen": "autokoobas.ee",
+  "firma": "Autokoobas OÜ",
+  "id": "autokoobas",
+  "keel": "et",
+  "kontakt": "aleksandr@gradiart.eu",
+  "kuupaev": "22.12.2026",
+  "muutused": [
+    {
+      "enne_et": "Lehe kirjeldus otsingumootoritele on ainult „Autokoobas“.",
+      "enne_ru": "Описание сайта для поисковиков — только «Autokoobas».",
+      "uus_et": "Kirjeldus otsingu jaoks: autoremont Tallinna kesklinnas, Luha 34.",
+      "uus_ru": "Описание для поиска: ремонт авто в центре Таллина, Luha 34."
+    },
+    {
+      "enne_et": "Facebooki nupp viib Facebooki avalehele, mitte teie lehele.",
+      "enne_ru": "Кнопка Facebook ведёт на главную страницу Facebook, а не на вашу страницу.",
+      "uus_et": "Ainult töötavad lingid: helistamine, e-post ja kaart.",
+      "uus_ru": "Только рабочие ссылки: звонок, e-mail и карта."
+    },
+    {
+      "enne_et": "Lahtiolekuaegu lehel ei ole ja suur osa lehest on tühjad plokid.",
+      "enne_ru": "Часов работы на сайте нет, а большая часть страницы — пустые блоки.",
+      "uus_et": "Teenused, hinnakiri ja lahtiolekuajad on kohe näha.",
+      "uus_ru": "Услуги, цены и часы работы видны сразу."
+    },
+    {
+      "uus_et": "Telefonis on nupp „Helista“ alati käepärast.",
+      "uus_ru": "На телефоне кнопка «Позвонить» всегда под рукой."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_074603_55e86bbb-4343-455b-b9f8-f1ca6cb20ab3.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_074604_69319934-9af0-41cb-8f42-5d06fcbbb7d5.png"
+    }
+  ],
+  "url": "https://www.autokoobas.ee/"
+}
