@@ -1,0 +1,43 @@
+{
+  "id": "kyytriratsep",
+  "firma": "Küütri Rätsep",
+  "url": "https://www.kyytriratsep.ee/et",
+  "domeen": "kyytriratsep.ee",
+  "keel": "et",
+  "kuupaev": "22.12.2026",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Google’i jaoks on avalehe kirjelduseks jäänud juhuslikud tähed „dyrdbk,jh“ ja pealkiri on „ESILEHT – Kuutriratsep“.",
+      "enne_ru": "Описанием главной страницы для Google остались случайные буквы «dyrdbk,jh», а заголовок — «ESILEHT – Kuutriratsep».",
+      "uus_et": "Selge pealkiri ja kirjeldus: rätsep Tartus, Vanemuise 52, parandus ja laenutus.",
+      "uus_ru": "Понятный заголовок и описание: ателье в Тарту, Vanemuise 52, ремонт и прокат одежды."
+    },
+    {
+      "enne_et": "Avalehel on üks foto ja kaks rida teksti; teenused ja hinnad on eraldi lehtedel menüüs.",
+      "enne_ru": "На главной одна фотография и две строки текста; услуги и цены спрятаны на отдельных страницах в меню.",
+      "uus_et": "Parandus, laenutus ja teie enda hinnad on kohe avalehel.",
+      "uus_ru": "Ремонт, прокат и ваши же цены видны сразу на главной."
+    },
+    {
+      "enne_et": "Telefon ja aadress on avalehel väikeses kirjas lehe lõpus, lahtiolekuajad ainult kontaktilehel.",
+      "enne_ru": "Телефон и адрес на главной — мелким шрифтом в самом низу, часы работы только на странице контактов.",
+      "uus_et": "Nupp „Helista“, aadress ja kellaajad on kohe näha, ka telefonis.",
+      "uus_ru": "Кнопка «Позвонить», адрес и часы видны сразу, и на телефоне тоже."
+    },
+    {
+      "uus_et": "Eesti ja inglise keel ühe nupuga, nagu teie praegusel lehel.",
+      "uus_ru": "Эстонский и английский одним нажатием, как на вашем нынешнем сайте."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_081412_b600278e-7f9e-4fc6-9e70-9ef4331fe1bd.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_081412_f1410dc1-f307-4f5a-8f98-e9782f5f9362.png"
+    }
+  ]
+}

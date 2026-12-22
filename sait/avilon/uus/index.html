@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kujundusnäidis · Avilon Auto, autoteenindus Narvas · Gradiart</title>
+<meta name="description" content="Avilon Auto: autode diagnostika, hooldus ja remont Narvas, Võidu prospekt 19. Kujundusnäidis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1f5fc4;--deep:#0f2f66;--sky:#dfe9f8;--bg:#fff;--ink:#101b2e;--mut:#54627a;--line:#cbd8ec;--sig:#ffd23f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--ink);font:18px/1.55 "Sofia Sans",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sig);outline-offset:3px}
+html:not([lang=ru]) .ru,html[lang=ru] .et{display:none!important}
+.concept{background:#ffe9a8;color:#3a2c00;font-size:14px;text-align:center;padding:8px 16px;line-height:1.4}
+.wrap{max-width:1200px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:26px;min-height:72px}
+.logo{font:800 32px/1 "Sofia Sans Condensed",sans-serif;color:var(--deep);text-decoration:none;white-space:nowrap}.logo i{font-style:normal;color:var(--blue)}
+nav{display:flex;gap:26px;margin-left:auto;font-weight:500}nav a{text-decoration:none}nav a:hover{color:var(--blue)}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{font:700 14px "Sofia Sans",sans-serif;border:0;background:none;color:var(--mut);padding:9px 13px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--deep);color:#fff}
+.call{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:8px;white-space:nowrap}
+.call:hover{background:var(--deep)}
+.sigb{background:var(--sig);color:#1c1a08}.sigb:hover{background:#ffe07a}
+.ghost{display:inline-flex;align-items:center;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:8px;border:2px solid #ffffff70}.ghost:hover{border-color:#fff}
+.hero{background:var(--blue);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px;align-items:center}
+.hero .t{padding:64px 0}
+h1{font:800 clamp(46px,6.4vw,84px)/.95 "Sofia Sans Condensed",sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.lead{font-size:21px;color:#e3edfc;margin:22px 0 30px;max-width:27em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.pic{align-self:stretch;margin-right:calc((100vw - min(100vw,1200px))/-2 - 20px)}
+.pic img{display:block;width:100%;height:100%;min-height:480px;object-fit:cover;object-position:62% 50%;background:#8fb0e2}
+.info{background:var(--deep);color:#fff}.info .wrap{display:flex;flex-wrap:wrap;gap:10px 48px;padding-top:18px;padding-bottom:18px;font-weight:500}
+.sec{padding:80px 0}
+h2{font:800 clamp(36px,4.6vw,58px)/1 "Sofia Sans Condensed",sans-serif;color:var(--deep);text-wrap:balance}
+.sub{color:var(--mut);margin-top:14px;max-width:38em}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px}
+.cols h3{font-size:21px;color:var(--blue);padding-bottom:12px;border-bottom:3px solid var(--blue)}
+.cols ul{list-style:none;padding:0}.cols li{padding:12px 0;border-bottom:1px solid var(--line);font-weight:500;line-height:1.35}
+.vw{background:var(--sky)}
+.vw .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+.vw img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:12px;background:#b8cbe8}
+.vw ul{padding-left:20px;margin-top:20px;display:grid;gap:8px}.vw li::marker{color:var(--blue)}
+.vw p{margin-top:18px;max-width:34em}
+.end{background:var(--deep);color:#fff}.end h2{color:#fff}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.contact .cta{margin-top:28px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 28px}dt{color:#a9bfe4}dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+footer{padding:26px 0;color:var(--mut);font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+.fab{display:none}
+@media(max-width:880px){
+nav,.bar .call{display:none}.lang{margin-left:auto}
+.hero .wrap,.vw .wrap,.contact,.cols{grid-template-columns:minmax(0,1fr)}
+.hero .t{padding:40px 0 32px}.pic{margin:0 -20px}.pic img{min-height:0;height:auto;aspect-ratio:3/2}
+.info .wrap{flex-direction:column;gap:6px}.cols{gap:30px}.vw .wrap,.contact{gap:32px}.sec{padding:54px 0}footer{padding-bottom:104px}
+.fab{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:30;box-shadow:0 8px 24px #0f2f6666}}
+</style>
+</head>
+<body>
+<div class="concept"><span class="et"><b>Kujundusnäidis.</b> Gradiart’i kontseptsioon Avilon Auto OÜ jaoks. See ei ole ametlik koduleht.</span><span class="ru"><b>Пример дизайна.</b> Концепт Gradiart для Avilon Auto OÜ. Это не официальный сайт.</span></div>
+<header><div class="wrap bar">
+<a class="logo" href="#top">Avilon <i>Auto</i></a>
+<nav><a href="#teenused"><span class="et">Teenused</span><span class="ru">Услуги</span></a><a href="#diagnostika"><span class="et">Diagnostika</span><span class="ru">Диагностика</span></a><a href="#kontakt"><span class="et">Kontakt</span><span class="ru">Контакты</span></a></nav>
+<div class="lang" role="group" aria-label="Keel / Язык"><button type="button" data-l="et" aria-pressed="true">ET</button><button type="button" data-l="ru" aria-pressed="false">RU</button></div>
+<a class="call" href="tel:+37253436895">5343 6895</a>
+</div></header>
+<section class="hero" id="top"><div class="wrap">
+<div class="t"><h1><span class="et">Autoremont ja hooldus Narvas</span><span class="ru">Ремонт и обслуживание авто в Нарве</span></h1>
+<p class="lead"><span class="et">Sõiduautod, maasturid ja mikrobussid täismassiga kuni 4 tonni. Kõigile töödele anname garantii.</span><span class="ru">Легковые автомобили, внедорожники и микроавтобусы общей массой до 4 тонн. На все работы даём гарантию.</span></p>
+<div class="cta"><a class="call sigb" href="tel:+37253436895"><span class="et">Helista 5343 6895</span><span class="ru">Позвонить 5343 6895</span></a><a class="ghost" href="#teenused"><span class="et">Vaata teenuseid</span><span class="ru">Все услуги</span></a></div></div>
+<div class="pic"><img src="pilt-1.jpg" alt="" width="1536" height="1024"></div>
+</div></section>
+<div class="info"><div class="wrap"><span>Võidu prospekt 19, Narva</span><span class="et">E–R 8.00–17.00</span><span class="ru">Пн–Пт 8.00–17.00</span><span class="et">Laupäeval kokkuleppel</span><span class="ru">В субботу по договорённости</span></div></div>
+<section class="sec" id="teenused"><div class="wrap">
+<h2><span class="et">Teenused</span><span class="ru">Услуги</span></h2>
+<div class="cols">
+<div><h3><span class="et">Diagnostika ja elekter</span><span class="ru">Диагностика и электрика</span></h3><ul>
+<li><span class="et">Autodiagnostika</span><span class="ru">Компьютерная диагностика</span></li>
+<li><span class="et">Autoelektritööd</span><span class="ru">Ремонт электрооборудования</span></li>
+<li><span class="et">Konditsioneeri hooldus ja remont</span><span class="ru">Обслуживание и ремонт кондиционеров</span></li>
+<li><span class="et">Tulede kontroll ja reguleerimine</span><span class="ru">Проверка и регулировка фар</span></li></ul></div>
+<div><h3><span class="et">Remont ja hooldus</span><span class="ru">Ремонт и обслуживание</span></h3><ul>
+<li><span class="et">Korraline hooldus</span><span class="ru">Плановое обслуживание</span></li>
+<li><span class="et">Mootori remont</span><span class="ru">Ремонт двигателя</span></li>
+<li><span class="et">Veermiku kontroll ja remont</span><span class="ru">Проверка и ремонт ходовой части</span></li>
+<li><span class="et">Pidurite kontroll</span><span class="ru">Проверка тормозов</span></li></ul></div>
+<div><h3><span class="et">Rattad ja muu</span><span class="ru">Колёса и другое</span></h3><ul>
+<li><span class="et">3D-sillastend: kontroll ja reguleerimine</span><span class="ru">Развал-схождение 3D</span></li>
+<li><span class="et">Rehvitööd ja rehvihotell</span><span class="ru">Шиномонтаж и сезонное хранение шин</span></li>
+<li><span class="et">Varuosad ja tarvikud</span><span class="ru">Автозапчасти и аксессуары</span></li>
+<li><span class="et">Käsipesula, salongi osoonimine</span><span class="ru">Ручная мойка, озонирование салона</span></li></ul></div>
+</div>
+</div></section>
+<section class="sec vw" id="diagnostika"><div class="wrap">
+<div><h2><span class="et">Škoda ja Volkswageni diagnostika</span><span class="ru">Дилерская диагностика Škoda и Volkswagen</span></h2>
+<p><span class="et">Töötame tarkvaraga ODIS ja tehase veebipõhise toega.</span><span class="ru">Работаем с программой ODIS и онлайн-поддержкой завода.</span></p>
+<ul>
+<li><span class="et">Juhtplokkide ja võtmete kodeerimine</span><span class="ru">Кодирование блоков управления и ключей</span></li>
+<li><span class="et">Tarkvara uuendamine</span><span class="ru">Обновление программного обеспечения</span></li>
+<li><span class="et">Hoolduse kanne elektroonilisse hooldusraamatusse</span><span class="ru">Отметка о ТО в электронной сервисной книге</span></li></ul></div>
+<img src="pilt-2.jpg" alt="" loading="lazy" width="1536" height="1024">
+</div></section>
+<section class="sec end" id="kontakt"><div class="wrap contact">
+<div><h2><span class="et">Leppige aeg kokku</span><span class="ru">Договоритесь о времени</span></h2>
+<div class="cta"><a class="call sigb" href="tel:+37253436895"><span class="et">Helista</span><span class="ru">Позвонить</span></a><a class="ghost" href="https://www.google.com/maps/search/?api=1&query=Avilon+Auto+V%C3%B5idu+prospekt+19+Narva" target="_blank" rel="noopener"><span class="et">Ava kaart</span><span class="ru">Открыть карту</span></a></div></div>
+<dl>
+<dt><span class="et">Aadress</span><span class="ru">Адрес</span></dt><dd>Võidu prospekt 19, 21008 Narva</dd>
+<dt><span class="et">Telefon</span><span class="ru">Телефон</span></dt><dd><a href="tel:+37253436895">+372 5343 6895</a></dd>
+<dt>E-mail</dt><dd><a href="mailto:avilonauto@gmail.com">avilonauto@gmail.com</a></dd>
+<dt><span class="et">Avatud</span><span class="ru">Часы работы</span></dt><dd><span class="et">E–R 8.00–17.00, L kokkuleppel</span><span class="ru">Пн–Пт 8.00–17.00, Сб по договорённости</span></dd>
+</dl>
+</div></section>
+<footer><div class="wrap"><span>© Avilon Auto OÜ</span><span class="et">Kujundusnäidis: Gradiart · gradiart.eu · pildid on illustratiivsed</span><span class="ru">Пример дизайна: Gradiart · gradiart.eu · фото иллюстративные</span></div></footer>
+<a class="call fab" href="tel:+37253436895"><span class="et">Helista: 5343 6895</span><span class="ru">Позвонить: 5343 6895</span></a>
+<script>
+{
+const set=l=>{document.documentElement.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)))};
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>set(b.dataset.l));
+if(location.hash==='#ru')set('ru');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "id": "avilon",
+  "firma": "Avilon Auto OÜ",
+  "url": "https://avilon.ee/",
+  "domeen": "avilon.ee",
+  "keel": "et",
+  "kuupaev": "22.12.2026",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Google’is on lehe pealkiri „bosch service“ – firma nime ja autoremonti seal ei ole.",
+      "enne_ru": "В Google заголовок сайта — «bosch service»: ни названия фирмы, ни слова «ремонт» там нет.",
+      "uus_et": "Selge pealkiri: Avilon Auto, autoremont ja hooldus Narvas.",
+      "uus_ru": "Понятный заголовок: Avilon Auto, ремонт и обслуживание авто в Нарве."
+    },
+    {
+      "enne_et": "Avalehel on pikk tekst, teenuste loetelu on eraldi lehel.",
+      "enne_ru": "На главной длинный текст, а список услуг вынесен на отдельную страницу.",
+      "uus_et": "Kõik teenused on avalehel kolmes selges rühmas.",
+      "uus_ru": "Все услуги на главной, в трёх понятных группах."
+    },
+    {
+      "enne_et": "Škoda ja Volkswageni diagnostikast räägib ainult venekeelne avaleht, eestikeelsel seda pole.",
+      "enne_ru": "О диагностике Škoda и Volkswagen рассказывает только русская главная, на эстонской этого нет.",
+      "uus_et": "Eesti- ja venekeelne leht on ühesuguse sisuga.",
+      "uus_ru": "Эстонская и русская версии одинаковы по содержанию."
+    },
+    {
+      "uus_et": "Nupp „Helista“ on telefonis alati käepärast; aadress ja kellaajad on kohe esimese pildi all.",
+      "uus_ru": "Кнопка «Позвонить» на телефоне всегда под рукой; адрес и часы работы сразу под первым экраном."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_081414_600613fa-716e-4d58-ad8f-373a7b1badc0.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_081416_89050c04-4d97-4c40-afe7-22faefde0804.png"
+    }
+  ]
+}

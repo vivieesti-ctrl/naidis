@@ -1,0 +1,51 @@
+{
+  "id": "dandy",
+  "firma": "Ilusalong Dandy",
+  "ilma_saidita": true,
+  "keel": "ru",
+  "kuupaev": "22.12.2026",
+  "kontakt": "aleksandr@gradiart.eu",
+  "praegu_et": [
+    "Facebooki leht, kus teenuste tutvustus katkeb poole sõna pealt",
+    "Kaart Google’is ja kirjed kataloogides",
+    "Kataloogis ja Facebookis on erinevad e-posti aadressid"
+  ],
+  "praegu_ru": [
+    "Страница в Facebook, где описание услуг обрывается на полуслове",
+    "Карточка в Google и записи в каталогах",
+    "В каталоге и в Facebook указаны разные адреса почты"
+  ],
+  "kaart": "https://www.facebook.com/IlusalongDandy/",
+  "kaart_nimi_et": "Facebooki leht",
+  "kaart_nimi_ru": "страница в Facebook",
+  "muutused": [
+    {
+      "enne_et": "Facebookis katkeb tutvustus sõnaga „косме“ – kõiki teenuseid klient sealt ei näe.",
+      "enne_ru": "В Facebook описание обрывается на «косме» — всех услуг клиент там не видит.",
+      "uus_et": "Kõik teenused ühel lehel, selgelt rühmitatud.",
+      "uus_ru": "Все услуги на одной странице, разложены по группам."
+    },
+    {
+      "enne_et": "Kontaktid on laiali: Facebook, Google’i kaart ja kataloogid, e-posti aadress on kohati erinev.",
+      "enne_ru": "Контакты разбросаны: Facebook, карточка в Google и каталоги, адрес почты местами разный.",
+      "uus_et": "Aadress, kellaajad, kaart ja nupp „Helista“ on ühes kohas.",
+      "uus_ru": "Адрес, часы, карта и кнопка «Позвонить» в одном месте."
+    },
+    {
+      "enne_et": "Tutvustus on ainult vene keeles.",
+      "enne_ru": "Описание только на русском языке.",
+      "uus_et": "Eesti ja vene keel ühe nupuga.",
+      "uus_ru": "Эстонский и русский одним нажатием."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_081413_9be82181-f0da-4619-b40e-933dfafd8514.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261222_081413_19640471-62b0-4fdb-8bd5-7ecdfd629ecf.png"
+    }
+  ]
+}

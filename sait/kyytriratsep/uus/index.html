@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kujundusnäidis · Küütri Rätsep, Tartu · Gradiart</title>
+<meta name="description" content="Rätsep Tartus, Vanemuise 52: riiete parandus, ülikondade ja frakkide laenutus, tõmblukkude vahetus. Kujundusnäidis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cloth:#1c2740;--cloth2:#283656;--chalk:#eef1f5;--paper:#f7f8fa;--ink:#18203a;--mut:#5b6479;--line:#d3d9e3;--tape:#f2c230}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{background:var(--paper);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tape);outline-offset:3px}
+html:not([lang=en]) .en,html[lang=en] .et{display:none!important}
+.concept{background:#ffe9a8;color:#3a2c00;font-size:14px;text-align:center;padding:8px 16px;line-height:1.4}
+.wrap{max-width:1140px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:var(--cloth);color:var(--chalk)}
+.bar{display:flex;align-items:center;gap:24px;min-height:72px}
+.logo{font:400 27px/1 Gloock,Georgia,serif;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:24px;margin-left:auto;font-weight:500}nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.lang{display:flex;gap:2px}
+.lang button{font:700 14px Figtree,sans-serif;border:0;background:none;color:#aab4c9;padding:10px 9px;cursor:pointer}
+.lang button[aria-pressed=true]{color:#fff;box-shadow:inset 0 -2px var(--tape)}
+.call{display:inline-flex;align-items:center;justify-content:center;background:var(--tape);color:#1b1a10;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:6px;white-space:nowrap}
+.call:hover{background:#ffd450}
+.ghost{display:inline-flex;align-items:center;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:6px;border:2px dashed #ffffff80}
+.ghost:hover{border-color:#fff}
+.hero{background:var(--cloth);color:var(--chalk);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:52px;align-items:center;padding-top:44px;padding-bottom:72px}
+h1{font:400 clamp(42px,5.6vw,72px)/1.04 Gloock,Georgia,serif;letter-spacing:-.01em;text-wrap:balance}
+.lead{font-size:20px;color:#cdd5e4;margin:22px 0 30px;max-width:29em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;background:var(--cloth2);outline:2px dashed #ffffff8c;outline-offset:-16px}
+.facts{background:var(--cloth2);color:var(--chalk)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.facts div div{padding:22px 24px 22px 0}.facts b{display:block;font-size:18px}.facts span{color:#bfc9dc}
+.sec{padding:84px 0}
+h2{font:400 clamp(32px,4vw,46px)/1.1 Gloock,Georgia,serif;text-wrap:balance}
+.sub{color:var(--mut);margin-top:12px;max-width:40em}
+.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:36px;padding:0;list-style:none}
+.price li{display:flex;align-items:baseline;gap:10px;padding:13px 0}
+.price li::before{content:"";order:1;flex:1;border-bottom:2px dashed var(--line)}
+.price b{order:2;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rent{background:#fff;border-block:1px solid var(--line)}
+.rent .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.rent img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--line)}
+.rent .price{grid-template-columns:minmax(0,1fr);margin-top:22px}
+.days{margin-top:22px;padding:16px 20px;background:var(--paper);border-left:0;font-weight:500}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px}
+.more h3{font-size:20px;line-height:1.3;margin-bottom:8px}.more p{color:var(--mut)}
+.band{background:var(--cloth);color:var(--chalk)}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 28px;font-size:18px}
+dt{color:#aab4c9}dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+.contact .cta{margin-top:28px}
+footer{padding:26px 0;color:var(--mut);font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+.fab{display:none}
+@media(max-width:860px){
+nav,.bar .call{display:none}.lang{margin-left:auto}
+.hero .wrap,.rent .wrap,.contact{grid-template-columns:minmax(0,1fr);gap:32px}.hero .wrap{padding-top:32px;padding-bottom:48px}
+.facts .wrap,.price,.more{grid-template-columns:minmax(0,1fr)}.facts div div{padding:14px 0;border-bottom:1px dashed #ffffff40}.facts div div:last-child{border:0}
+.more{gap:26px}.sec{padding:56px 0}footer{padding-bottom:100px}
+.fab{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:30;box-shadow:0 8px 24px #0005}}
+</style>
+</head>
+<body>
+<div class="concept"><b>Kujundusnäidis.</b> Gradiart’i kontseptsioon Küütri Rätsepa jaoks. See ei ole ametlik koduleht. · Пример дизайна, это не официальный сайт.</div>
+<header><div class="wrap bar">
+<a class="logo" href="#top">Küütri Rätsep</a>
+<nav><a href="#parandus"><span class="et">Parandus</span><span class="en">Repairs</span></a><a href="#laenutus"><span class="et">Laenutus</span><span class="en">Hire</span></a><a href="#kontakt"><span class="et">Kontakt</span><span class="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Keel / Language"><button type="button" data-l="et" aria-pressed="true">ET</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+<a class="call" href="tel:+3727441332">744 1332</a>
+</div></header>
+<section class="hero" id="top"><div class="wrap">
+<div>
+<h1><span class="et">Riided, mis istuvad just teile</span><span class="en">Clothes that fit you</span></h1>
+<p class="lead"><span class="et">Tartu vanim rätsepatöökoda. Parandame ja kohendame rõivaid, laenutame ülikondi, smokinguid ja frakke ning õmbleme viigipükse teie mõõtude järgi.</span><span class="en">The oldest tailor’s workshop in Tartu. We repair and alter clothes, hire out suits, tuxedos and tailcoats, and sew trousers to your measurements.</span></p>
+<div class="cta"><a class="call" href="tel:+3727441332"><span class="et">Helista 744 1332</span><span class="en">Call 744 1332</span></a><a class="ghost" href="#parandus"><span class="et">Vaata hindu</span><span class="en">See prices</span></a></div>
+</div>
+<img src="pilt-1.jpg" alt="" width="1536" height="1024">
+</div></section>
+<div class="facts"><div class="wrap">
+<div><b>Vanemuise 52, Tartu</b><span>50410</span></div>
+<div><b><span class="et" style="color:inherit">E–R 10.00–17.00</span><span class="en" style="color:inherit">Mon–Fri 10.00–17.00</span></b><span class="et">Töökoda</span><span class="en">Workshop</span></div>
+<div><b>Urmas Pikhof</b><span class="et">Meister, ametit pidanud üle 30 aasta</span><span class="en">Master tailor for more than 30 years</span></div>
+</div></div>
+
+<section class="sec" id="parandus"><div class="wrap">
+<h2><span class="et">Riiete parandus ja kohendamine</span><span class="en">Repairs and alterations</span></h2>
+<p class="sub"><span class="et">Pisiparandused algavad 5 eurost. Täpse hinna ütleb meister kohapeal, sõltuvalt töö keerukusest.</span><span class="en">Small repairs start at 5 euros. The tailor confirms the exact price on site, depending on the work.</span></p>
+<ul class="price" id="p1"></ul>
+</div></section>
+
+<section class="sec rent" id="laenutus"><div class="wrap">
+<img src="pilt-2.jpg" alt="" loading="lazy" width="1536" height="1024">
+<div>
+<h2><span class="et">Pidulike rõivaste laenutus</span><span class="en">Formal wear hire</span></h2>
+<p class="sub"><span class="et">Hinnad kehtivad 1–3 päevaks. Kui rõivast on vaja teie mõõtudele kohendada, tulge paar päeva varem.</span><span class="en">Prices are for 1–3 days. If the garment needs adjusting to your size, please come a couple of days earlier.</span></p>
+<ul class="price" id="p2"></ul>
+<p class="days"><span class="et">Laenutus on avatud esmaspäeval, teisipäeval ja reedel. Teistel päevadel kokkuleppel: <a href="tel:+3725107812">510 7812</a>.</span><span class="en">Hire is open on Monday, Tuesday and Friday. Other days by arrangement: <a href="tel:+3725107812">510 7812</a>.</span></p>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<h2><span class="et">Veel meie töökojas</span><span class="en">Also in our workshop</span></h2>
+<div class="more">
+<div><h3><span class="et">Viigipüksid mõõtude järgi</span><span class="en">Made-to-measure trousers</span></h3><p><span class="et">Käsitöö, mis arvestab kandja vajadusi. Alates 250 €.</span><span class="en">Handwork made around the wearer. From 250 €.</span></p></div>
+<div><h3><span class="et">Ülikonnad, smokingud ja frakid tellimisel</span><span class="en">Suits, tuxedos and tailcoats to order</span></h3><p><span class="et">Saksa firma Wilvorst rõivad ettetellimisel. Tellimisaeg on 2 nädalat.</span><span class="en">Garments by the German maker Wilvorst. Delivery takes 2 weeks.</span></p></div>
+<div><h3><span class="et">Trukkide paigaldamine</span><span class="en">Snap buttons</span></h3><p><span class="et">Esmaspäeval, teisipäeval ja reedel. Muul ajal helistage ette.</span><span class="en">On Monday, Tuesday and Friday. Please call ahead for other days.</span></p></div>
+</div>
+</div></section>
+
+<section class="sec band" id="kontakt"><div class="wrap contact">
+<div><h2><span class="et">Tulge Vanemuise 52</span><span class="en">Visit us at Vanemuise 52</span></h2>
+<div class="cta"><a class="call" href="tel:+3727441332"><span class="et">Helista</span><span class="en">Call</span></a><a class="ghost" href="https://www.google.com/maps/search/?api=1&query=K%C3%BC%C3%BCtri+R%C3%A4tsep+Vanemuise+52+Tartu" target="_blank" rel="noopener"><span class="et">Ava kaart</span><span class="en">Open map</span></a></div></div>
+<dl>
+<dt><span class="et">Aadress</span><span class="en">Address</span></dt><dd>Vanemuise 52, 50410 Tartu</dd>
+<dt><span class="et">Telefon</span><span class="en">Phone</span></dt><dd><a href="tel:+3727441332">+372 744 1332</a><br><a href="tel:+3725107812">+372 510 7812</a></dd>
+<dt>E-mail</dt><dd><a href="mailto:kyytri@gmail.com">kyytri@gmail.com</a></dd>
+<dt><span class="et">Avatud</span><span class="en">Open</span></dt><dd><span class="et">E–R 10.00–17.00</span><span class="en">Mon–Fri 10.00–17.00</span></dd>
+</dl>
+</div></section>
+<footer><div class="wrap"><span>© Küütri Rätsep</span><span>Kujundusnäidis: Gradiart · gradiart.eu · pildid on illustratiivsed / фото иллюстративные</span><span class="et">Hinnad: kyytriratsep.ee, 22.12.2026</span><span class="en">Prices: kyytriratsep.ee, 22.12.2026</span></div></footer>
+<a class="call fab" href="tel:+3727441332"><span class="et">Helista: 744 1332</span><span class="en">Call: 744 1332</span></a>
+<script>
+{
+const P={p1:[['Pükste pikkus','Trouser length','12'],['Viigipükste pikkus','Dress trouser length','15'],['Seeliku pikkus','Skirt length','15'],['Pintsaku varrukate pikkus','Jacket sleeve length','30'],['Pintsaku laius','Jacket width','40'],['Mantli pikkus','Coat length','40'],['Pükste lukk','Trouser zip','25'],['Kleidi või seeliku lukk','Dress or skirt zip','25'],['Jope lukk','Jacket zip','40'],['Voodri vahetus','Lining replacement','75']],
+p2:[['Pidulik ülikond','Formal suit','65',1],['Smokingu komplekt','Tuxedo set','115',1],['Fraki komplekt','Tailcoat set','125',1],['Pidulik vest ja lips','Formal waistcoat and tie','25',1],['Lakk-kingad','Patent shoes','30',1]]};
+const e=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+for(const id in P){const u=document.getElementById(id);for(const[a,b,h,f]of P[id]){const li=e('li'),k=e('b');k.append(e('span','et',(f?'':'alates ')+h+' €'),e('span','en',(f?'':'from ')+h+' €'));li.append(e('span','et',a),e('span','en',b),k);u.append(li)}}
+const set=l=>{document.documentElement.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)))};
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>set(b.dataset.l));
+if(location.hash==='#en')set('en');
+}
+</script>
+</body>
+</html>
