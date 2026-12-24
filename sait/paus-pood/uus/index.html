@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kujundusnäidis · Paus Pood & Cafe, Tallinn · Gradiart</title>
+<meta name="description" content="Skandinaavia stiilis pood ja kohvik Tallinna vanalinnas, Uus 13: kohv, pulla, šokolaad, keraamika ja käsitöö. Kujundusnäidis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#2f5a34;--wall2:#264b2b;--leaf:#a9d46a;--door:#7d3a2b;--pink:#f08aa8;--ink:#1d2b1f;--mut:#566353;--pale:#eaf1e3;--line:#c9d6be}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:#fff;color:var(--ink);font:400 18px/1.55 "Familjen Grotesk",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.concept{background:var(--ink);color:#fff;font-size:14px;text-align:center;padding:8px 16px;line-height:1.4}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:var(--wall);color:#fff}
+.bar{display:flex;align-items:center;gap:26px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;text-decoration:none;white-space:nowrap}
+.logo i{display:flex;gap:5px}.logo i::before,.logo i::after{content:"";width:8px;height:26px;background:#fff}
+nav{display:flex;gap:24px;margin-left:auto;font-weight:500}nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.lang{display:flex}
+.lang button{font:600 15px "Familjen Grotesk",sans-serif;min-width:42px;min-height:44px;border:0;background:none;color:#c5d8c0;cursor:pointer}
+.lang button[aria-pressed=true]{color:#fff;box-shadow:inset 0 -3px var(--leaf)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:700;text-decoration:none;background:var(--leaf);color:var(--ink)}
+.btn:hover{background:#bce382}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.line:hover{background:#ffffff1f}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero{background:var(--wall);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:end}
+.hero .t{padding:56px 0 84px;align-self:center}
+h1{font-size:clamp(46px,6.6vw,88px);line-height:.98;font-weight:700;letter-spacing:-.03em;text-wrap:balance}
+.lead{font-size:21px;line-height:1.5;color:#dbe8d5;margin:24px 0 32px;max-width:27em}
+.hero .ph{position:relative;align-self:stretch;min-height:560px;margin:0}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:64% 50%;display:block}
+.week{background:var(--wall2);color:#fff}
+.week .wrap{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:20px 56px;align-items:center;padding-top:30px;padding-bottom:30px}
+.week p{font-size:20px;font-weight:600;line-height:1.35}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;list-style:none;padding:0}
+.days li{text-align:center;padding:10px 2px;font-weight:700;background:#fff;color:var(--ink);line-height:1.3}
+.days li span{display:block;font-weight:500;font-size:14px;color:var(--mut)}
+.days li.off{background:none;color:#b9cdb4;box-shadow:inset 0 0 0 1px #ffffff40}.days li.off span{color:inherit}
+.days li.now{background:var(--leaf)}.days li.now span{color:var(--ink)}
+.days li.off.now{background:none;box-shadow:inset 0 0 0 2px var(--leaf)}.days li.off.now span{color:inherit}
+.sec{padding:96px 0}
+h2{font-size:clamp(34px,4.4vw,56px);line-height:1.04;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+.sub{color:var(--mut);margin-top:16px;max-width:34em;font-size:19px}
+.cafe{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:start}
+.cph{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;margin-top:32px}
+.menu{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.menu li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.menu b{font-size:23px;line-height:1.25}.menu span{color:var(--mut)}
+.shop{background:var(--pale)}
+.shop svg{display:block;width:100%;height:auto;margin:44px 0 40px}
+.goods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.goods h3{font-size:24px;line-height:1.25;margin-bottom:6px}.goods p{color:var(--mut)}
+.val{font-size:clamp(28px,3.7vw,46px);line-height:1.2;font-weight:600;letter-spacing:-.015em;max-width:21em;text-wrap:balance}
+.val+p{margin-top:20px;color:var(--mut);max-width:36em}
+.sec.vals{background:var(--wall);color:#fff;overflow:hidden;padding-bottom:0}
+.vals .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:end}
+.vals .t{align-self:center;padding-bottom:96px}.vals .val+p{color:#dbe8d5}
+.vals svg{display:block;width:100%;height:auto;max-height:470px}
+.end{background:var(--door);color:#fff}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end}
+.end .cta{margin-top:32px}.end .btn:not(.line){background:#fff}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 28px;font-size:19px}dt{color:#efcfc6}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+footer{padding:26px 0;color:var(--mut);font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+@media(max-width:900px){
+nav{display:none}.lang{margin-left:auto}.wrap{padding:0 18px}.bar{gap:10px;min-height:64px}.logo{font-size:18px;gap:9px}.logo i::before,.logo i::after{height:22px;width:7px}.lang button{min-width:36px}
+.hero .wrap,.cafe,.goods,.end .wrap,.week .wrap,.vals .wrap{grid-template-columns:minmax(0,1fr)}
+.hero .wrap{gap:0}.hero .t{padding:36px 0 30px}.hero .ph{min-height:0;aspect-ratio:3/2;margin:0 -18px}.vals .wrap{gap:8px}.vals .t{padding-bottom:16px}.vals svg{max-height:380px}.lead{font-size:19px;margin:18px 0 26px}
+.cafe,.end .wrap{gap:36px}.goods{gap:26px}.sec{padding:64px 0}
+.days{gap:4px}.days li span{font-size:12px}
+.shop .pan{overflow:hidden}.shop svg{width:150%;margin:32px 0 30px -25%}}
+@media(max-width:420px){.logo em{display:none}.menu li{grid-template-columns:minmax(0,1fr)}}
+.logo em{font-style:normal}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="concept"><b>Kujundusnäidis.</b> Gradiart’i kontseptsioon Paus Pood & Cafe jaoks. See ei ole ametlik koduleht. · Design concept, not the official website.</div>
+<header><div class="wrap bar">
+<a class="logo" href="#top"><i aria-hidden="true"></i><span>Paus <em>Pood & Cafe</em></span></a>
+<nav><a href="#kohvik" data-t="n1"></a><a href="#pood" data-t="n2"></a><a href="#tule" data-t="n3"></a></nav>
+<div class="lang" role="group" aria-label="Keel / Language"><button type="button" data-l="et">ET</button><button type="button" data-l="en">EN</button><button type="button" data-l="fi">FI</button><button type="button" data-l="sv">SV</button></div>
+</div></header>
+<main>
+<section class="hero" id="top"><div class="wrap">
+<div class="t"><h1 data-t="h1"></h1><p class="lead" data-t="lead"></p>
+<div class="cta"><a class="btn" data-map data-t="map" target="_blank" rel="noopener"></a><a class="btn line" href="#kohvik" data-t="see"></a></div></div>
+<figure class="ph"><img src="pilt-1.jpg" alt="" width="1024" height="688"></figure>
+</div></section>
+<section class="week"><div class="wrap"><p data-t="open"></p><ul class="days" id="days"></ul></div></section>
+
+<section class="sec" id="kohvik"><div class="wrap cafe">
+<div><h2 data-t="ch"></h2><p class="sub" data-t="cs"></p><img class="cph" src="pilt-2.jpg" alt="" loading="lazy" width="720" height="720"></div>
+<ul class="menu" id="menu"></ul></div></section>
+
+<section class="sec shop" id="pood"><div class="wrap"><h2 data-t="sh"></h2><p class="sub" data-t="ss"></p>
+<div class="pan"><svg viewBox="0 -10 1100 240" aria-hidden="true">
+<rect x="0" y="196" width="1100" height="16" fill="#c08a4f"/><path d="M110 212h26v18h-26zM964 212h26v18h-26z" fill="#9b6b39"/>
+<g><path d="M70 120h190c0 48-34 76-70 76h-50c-36 0-70-28-70-76z" fill="#8d4631"/><ellipse cx="165" cy="120" rx="95" ry="17" fill="#23463f"/></g>
+<g><path d="M290 134h150c0 40-26 62-54 62h-42c-28 0-54-22-54-62z" fill="#8d4631"/><ellipse cx="365" cy="134" rx="75" ry="14" fill="#23463f"/></g>
+<g><path d="M470 78h92v96c0 14-8 22-20 22h-52c-12 0-20-8-20-22z" fill="#fff"/><path d="M562 100c40-6 42 60 0 58" fill="none" stroke="#fff" stroke-width="12"/><ellipse cx="516" cy="78" rx="46" ry="10" fill="#4b2b1d"/><path d="M470 128h92v14h-92z" fill="#2f5a34"/></g>
+<g><path d="M640 70c-4-30 54-30 50 0l16 40c22 60-6 86-20 86h-42c-14 0-42-26-20-86z" fill="#2f5a34"/><path d="M665 52C660 20 640 14 632 2M668 52c2-26 18-34 30-40" stroke="#4f8a3c" stroke-width="5" fill="none"/><circle cx="632" cy="6" r="10" fill="#f08aa8"/><circle cx="699" cy="11" r="10" fill="#f08aa8"/></g>
+<g><path d="M752 160h150v36H752z" fill="#f08aa8"/><path d="M764 124h126v36H764z" fill="#fff"/><path d="M764 136h126M764 148h126" stroke="#a9d46a" stroke-width="5"/><path d="M752 172h150M752 184h150" stroke="#fff" stroke-width="4"/></g>
+<g><path d="M930 96h110v100H930z" fill="#d9c3a3"/><path d="M930 96h110v26H930z" fill="#7d3a2b"/><path d="M972 140v34M998 140v34" stroke="#7d3a2b" stroke-width="11"/></g>
+</svg></div>
+<div class="goods" id="goods"></div></div></section>
+
+<section class="sec vals"><div class="wrap"><div class="t"><p class="val" data-t="val"></p><p data-t="vs"></p></div>
+<svg viewBox="0 0 560 600" aria-hidden="true">
+<!-- luugid = pausi märk -->
+<g fill="#fff"><rect x="20" y="40" width="128" height="470"/><rect x="412" y="40" width="128" height="470"/></g>
+<g fill="none" stroke="#cfdcc8" stroke-width="3"><rect x="38" y="60" width="92" height="196"/><rect x="38" y="276" width="92" height="214"/><rect x="430" y="60" width="92" height="196"/><rect x="430" y="276" width="92" height="214"/></g>
+<g stroke="#dfe8d9" stroke-width="3"><path d="M46 84h76M46 106h76M46 128h76M46 150h76M46 172h76M46 194h76M46 216h76M46 238h76M438 84h76M438 106h76M438 128h76M438 150h76M438 172h76M438 194h76M438 216h76M438 238h76"/></g>
+<rect x="166" y="22" width="228" height="488" fill="#d9c3a3"/><rect x="184" y="40" width="192" height="470" fill="#7d3a2b"/>
+<rect x="200" y="56" width="160" height="60" fill="#f6d98b"/><path d="M280 56v60" stroke="#7d3a2b" stroke-width="6"/>
+<rect x="206" y="138" width="148" height="196" fill="#f6d98b"/><path d="M280 138v196M206 236h148" stroke="#7d3a2b" stroke-width="7"/>
+<!-- silt -->
+<path d="M280 168 246 206h68z" fill="none" stroke="#1d2b1f" stroke-width="2"/><rect x="232" y="204" width="96" height="62" fill="#1d2b1f"/><path d="M268 218v34M292 218v34" stroke="#fff" stroke-width="10"/>
+<rect x="206" y="354" width="66" height="132" fill="#692e21"/><rect x="288" y="354" width="66" height="132" fill="#692e21"/><circle cx="362" cy="346" r="7" fill="#d9b25f"/>
+<path d="M120 510h320v36H120z" fill="#b9b6ab"/><path d="M84 546h392v54H84z" fill="#9f9c91"/><path d="M120 510h320v6H120zM84 546h392v6H84z" fill="#d2cfc4"/>
+<!-- lilled -->
+<g id="pot"><path d="M96 492h64l-9 54h-46z" fill="#4a4d4a"/><g fill="#4f8a3c"><ellipse cx="106" cy="482" rx="22" ry="13"/><ellipse cx="150" cy="482" rx="22" ry="13"/><ellipse cx="128" cy="476" rx="26" ry="15"/></g><g fill="#f08aa8"><circle cx="104" cy="458" r="11"/><circle cx="126" cy="446" r="12"/><circle cx="150" cy="458" r="11"/><circle cx="116" cy="470" r="9"/><circle cx="140" cy="470" r="9"/></g></g>
+<use href="#pot" x="304"/>
+</svg>
+</div></section>
+
+<section class="sec end" id="tule"><div class="wrap">
+<div><h2 data-t="eh"></h2><div class="cta"><a class="btn" data-map data-t="map" target="_blank" rel="noopener"></a><a class="btn line" href="https://www.instagram.com/pauspoodtallinn/" target="_blank" rel="noopener">Instagram</a></div></div>
+<dl><dt data-t="d1"></dt><dd data-t="d1v"></dd><dt data-t="d2"></dt><dd data-t="d2v"></dd><dt data-t="d3"></dt><dd data-t="d3v"></dd><dt>Instagram</dt><dd>@pauspoodtallinn</dd></dl>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Paus Pood & Cafe, Uus 13, Tallinn</span><span>Kujundusnäidis: Gradiart, gradiart.eu</span><span>Fotod on illustratiivsed · Photos are illustrative</span><span>Andmed: nsbp.eu/pauspood, 23.12.2026</span></div></footer>
+<script>
+{
+const T={
+et:{n1:'Kohvik',n2:'Pood',n3:'Tule külla',h1:'Tee vanalinnas paus',lead:'Väike pood, väike kohvik, suur eesmärk. Skandinaavia stiilis kohvik ja käsitööpood aadressil Uus 13.',map:'Ava kaart',see:'Mida pakume',open:'Avatud kolmapäevast pühapäevani 11.00–17.00',off:'suletud',D:['E','T','K','N','R','L','P'],
+ch:'Siin või kaasa',cs:'Istu laua taha või võta kohv jalutuskäigule kaasa.',
+M:[['Kohv ja kakao','Põhjamaises stiilis, kohapeal või kaasa'],['Pulla','Soome magus sai kohvi kõrvale'],['Šokolaad ja kommid','Kalev, Fazer, Dammenberg, Pergalė'],['Minimelts-jäätis','Valikus ka laktoosi- ja gluteenivabad maitsed'],['Kama','Tartu Mill']],
+sh:'Pood kohviku kõrval',ss:'Asjad, mida tahaks hoida ja kinkida.',G:[['Vaidava Ceramics','Keraamilised kausid ja nõud'],['Arabia ja Moomin','Põhjamaade tuntud disain'],['Käsitöö','Käsitsi tehtud esemed ja kunst']],
+val:'Aus kaubandus, öko, taaskasutus ja käsitöö.',vs:'Roheline ja rahulik koht Tallinna vanalinnas. Oleme NOMI Passi partner.',eh:'Tere tulemast!',d1:'Aadress',d1v:'Uus 13, Tallinna vanalinn',d2:'Avatud',d2v:'K–P 11.00–17.00',d3:'Keeled',d3v:'Eesti, soome, rootsi, inglise'},
+en:{n1:'Café',n2:'Shop',n3:'Visit us',h1:'Take a break in the Old Town',lead:'Small shop, small café, big purpose. A Scandinavian-style café and craft shop at Uus 13.',map:'Open map',see:'What we offer',open:'Open Wednesday to Sunday 11:00–17:00',off:'closed',D:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+ch:'Take away or take a break',cs:'Sit down at the table or bring your coffee along on your walk.',
+M:[['Coffee and cocoa','Nordic style, to stay or to go'],['Pulla','Finnish sweet bun to go with coffee'],['Chocolate and sweets','Kalev, Fazer, Dammenberg, Pergalė'],['Minimelts ice cream','Lactose-free and gluten-free flavours too'],['Kama','Tartu Mill']],
+sh:'The shop next to the café',ss:'Things to keep and to give.',G:[['Vaidava Ceramics','Ceramic bowls and tableware'],['Arabia and Moomin','Well-known Nordic design'],['Crafts','Handmade objects and art']],
+val:'Fair trade, organic, recycled and handmade.',vs:'A green and calm place in Tallinn Old Town. We are a NOMI Pass partner.',eh:'Welcome!',d1:'Address',d1v:'Uus 13, Tallinn Old Town',d2:'Open',d2v:'Wed–Sun 11:00–17:00',d3:'Languages',d3v:'Estonian, Finnish, Swedish, English'},
+fi:{n1:'Kahvila',n2:'Kauppa',n3:'Tule käymään',h1:'Nyt on tauon paikka',lead:'Pieni kauppa, pieni kahvila, suuri tarkoitus. Skandinaavistyylinen kahvila ja käsityökauppa Tallinnan vanhassakaupungissa, Uus 13.',map:'Avaa kartta',see:'Mitä tarjoamme',open:'Avoinna keskiviikosta sunnuntaihin 11.00–17.00',off:'suljettu',D:['Ma','Ti','Ke','To','Pe','La','Su'],
+ch:'Täällä tai mukaan',cs:'Istu pöytään tai ota kahvi mukaan kävelylle.',
+M:[['Kahvi ja kaakao','Pohjoismaiseen tyyliin, täällä tai mukaan'],['Pulla','Kahvin kanssa'],['Suklaa ja makeiset','Kalev, Fazer, Dammenberg, Pergalė'],['Minimelts-jäätelö','Myös laktoosittomia ja gluteenittomia makuja'],['Kama','Tartu Mill']],
+sh:'Kauppa kahvilan vieressä',ss:'Tavaroita itselle ja lahjaksi.',G:[['Vaidava Ceramics','Keraamisia kulhoja ja astioita'],['Arabia ja Moomin','Tunnettua pohjoismaista designia'],['Käsityöt','Käsintehtyjä esineitä ja taidetta']],
+val:'Reilua kauppaa, luomua, kierrätystä ja käsitöitä.',vs:'Vihreä ja rauhallinen paikka Tallinnan vanhassakaupungissa. Olemme NOMI Pass -kumppani.',eh:'Tervetuloa!',d1:'Osoite',d1v:'Uus 13, Tallinnan vanhakaupunki',d2:'Avoinna',d2v:'Ke–su 11.00–17.00',d3:'Kielet',d3v:'Viro, suomi, ruotsi, englanti'},
+sv:{n1:'Kafé',n2:'Butik',n3:'Hitta hit',h1:'Ta en paus i Gamla stan',lead:'Liten butik, litet kafé, stort syfte. Kafé och hantverksbutik i skandinavisk stil på Uus 13 i Tallinn.',map:'Öppna kartan',see:'Vad vi har',open:'Öppet onsdag till söndag 11.00–17.00',off:'stängt',D:['Mån','Tis','Ons','Tor','Fre','Lör','Sön'],
+ch:'Här eller med dig',cs:'Slå dig ner vid bordet eller ta med kaffet på promenaden.',
+M:[['Kaffe och kakao','I nordisk stil, här eller att ta med'],['Pulla','Finsk vetebulle till kaffet'],['Choklad och godis','Kalev, Fazer, Dammenberg, Pergalė'],['Minimelts-glass','Även laktosfria och glutenfria smaker'],['Kama','Tartu Mill']],
+sh:'Butiken intill kaféet',ss:'Saker att behålla och ge bort.',G:[['Vaidava Ceramics','Keramikskålar och servis'],['Arabia och Moomin','Välkänd nordisk design'],['Hantverk','Handgjorda föremål och konst']],
+val:'Rättvis handel, ekologiskt, återbruk och hantverk.',vs:'En grön och lugn plats i Tallinns gamla stad. Vi är NOMI Pass-partner.',eh:'Välkommen!',d1:'Adress',d1v:'Uus 13, Gamla stan i Tallinn',d2:'Öppet',d2v:'Ons–sön 11.00–17.00',d3:'Språk',d3v:'Estniska, finska, svenska, engelska'}};
+const e=(t,x,...k)=>{const n=document.createElement(t);if(x)n.textContent=x;n.append(...k);return n},$=i=>document.getElementById(i);
+let wd=-1;try{wd=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Tallinn',weekday:'short'}).format(new Date))}catch{}
+document.querySelectorAll('[data-map]').forEach(a=>a.href='https://www.google.com/maps/search/?api=1&query=Paus+Pood+Cafe+Uus+13+Tallinn');
+function set(l){const t=T[l];document.documentElement.lang=l;
+ document.querySelectorAll('[data-t]').forEach(n=>n.textContent=t[n.dataset.t]);
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));
+ $('days').replaceChildren(...t.D.map((d,i)=>{const n=e('li',d,e('span',i<2?t.off:'11–17'));n.className=(i<2?'off':'')+(i===wd?' now':'');if(i===wd)n.setAttribute('aria-current','date');return n}));
+ $('menu').replaceChildren(...t.M.map(([a,b])=>e('li','',e('b',a),e('span',b))));
+ $('goods').replaceChildren(...t.G.map(([a,b])=>e('div','',e('h3',a),e('p',b))))}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>set(b.dataset.l));
+const h=location.hash.slice(1);set(T[h]?h:'et');
+}
+</script>
+</body>
+</html>

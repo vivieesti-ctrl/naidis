@@ -1,0 +1,43 @@
+{
+  "id": "eedeniaed",
+  "firma": "Eedeni Aed",
+  "url": "https://www.eedeniaed.ee/",
+  "domeen": "eedeniaed.ee",
+  "keel": "et",
+  "kuupaev": "24.12.2026",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Avalehel on ainult pealkiri ja üks foto; teenused ja hinnad on menüü taga eraldi lehtedel.",
+      "enne_ru": "На главной только заголовок и одно фото, а услуги и цены спрятаны в меню на отдельных страницах.",
+      "uus_et": "Teenused ja hinnad on kohe avalehel, rühmade kaupa.",
+      "uus_ru": "Услуги и цены сразу на главной, разложены по группам."
+    },
+    {
+      "enne_et": "Google’i jaoks on avalehe pealkiri „- Eedeniaed by Volodin“ ja kirjeldust ei ole.",
+      "enne_ru": "Для Google заголовок главной — «- Eedeniaed by Volodin», описания нет.",
+      "uus_et": "Selge pealkiri ja kirjeldus: ilusalong Rakvere kesklinnas, Lai 11.",
+      "uus_ru": "Понятный заголовок и описание: салон красоты в центре Раквере, Lai 11."
+    },
+    {
+      "enne_et": "Broneerida saab ka vene keeles, kuid veebileht ise on eesti ja inglise keeles.",
+      "enne_ru": "Записаться можно и на русском, но сам сайт — на эстонском и английском.",
+      "uus_et": "Eesti ja vene keel ühe nupuga.",
+      "uus_ru": "Эстонский и русский одной кнопкой."
+    },
+    {
+      "uus_et": "Nupp „Broneeri aeg“ on esimesel ekraanil ja viib teie praegusesse broneerimissüsteemi.",
+      "uus_ru": "Кнопка «Записаться» на первом экране ведёт в вашу нынешнюю систему записи."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261224_074831_8a118f8f-e4df-4d4c-aa27-61bce8257bff.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261224_074832_e29cfe88-8e88-4480-9af0-745b174af12f.png"
+    }
+  ]
+}

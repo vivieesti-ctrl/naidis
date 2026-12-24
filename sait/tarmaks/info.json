@@ -1,0 +1,49 @@
+{
+  "id": "tarmaks",
+  "firma": "Tarmaks Autoservis OÜ",
+  "ilma_saidita": true,
+  "keel": "ru",
+  "kuupaev": "24.12.2026",
+  "kontakt": "aleksandr@gradiart.eu",
+  "praegu_et": [
+    "Kaart Google’is: aadress, telefon ja lahtiolekuajad",
+    "Kirjed ettevõtete kataloogides",
+    "Google’i kaardil on veebisaidi koht tühi"
+  ],
+  "praegu_ru": [
+    "Карточка в Google: адрес, телефон и часы работы",
+    "Записи в каталогах фирм",
+    "Место для сайта в карточке Google пустое"
+  ],
+  "kaart": "https://www.google.com/maps/place/?q=place_id:ChIJ1V2k-IJwlEYR6PlavvHrDxU",
+  "kaart_nimi_et": "Google’i kaart",
+  "kaart_nimi_ru": "карточка в Google",
+  "muutused": [
+    {
+      "enne_et": "Google’i kaardil on ainult üldine liik „Autoremonditöökoda“ – mida töökojas tehakse, klient sealt ei näe.",
+      "enne_ru": "В карточке Google указан только общий вид «Автомастерская» — что именно делают в мастерской, клиент не видит.",
+      "uus_et": "Oma leht, kuhu saab kirja panna kõik teie tööd.",
+      "uus_ru": "Своя страница, где можно перечислить все ваши работы."
+    },
+    {
+      "enne_et": "Oma veebiaadressi, mida kliendile saata, ei ole.",
+      "enne_ru": "Нет своего адреса в интернете, который можно отправить клиенту.",
+      "uus_et": "Üks lühike aadress: teenused, ajad, telefon ja kaart koos.",
+      "uus_ru": "Один короткий адрес: услуги, часы, телефон и карта вместе."
+    },
+    {
+      "uus_et": "Eesti ja vene keel ühe nupuga ning helistamine ühe puudutusega.",
+      "uus_ru": "Эстонский и русский одной кнопкой и звонок одним касанием."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261224_074831_ebb1f2dd-c3fa-4df0-8889-ae6ef8c7892c.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261224_074831_3aeb730b-9548-4442-b1ef-f45a787e51bf.png"
+    }
+  ]
+}

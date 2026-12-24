@@ -1,0 +1,37 @@
+{
+  "id": "paus-pood",
+  "firma": "Paus Pood & Cafe",
+  "url": "https://nsbp.eu/pauspood/",
+  "domeen": "nsbp.eu/pauspood",
+  "keel": "et",
+  "kuupaev": "24.12.2026",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Leht on kindla laiusega 320 px: arvutis on see kitsas riba ekraani keskel.",
+      "enne_ru": "Страница фиксированной ширины 320 px: на компьютере это узкая полоса посередине экрана.",
+      "uus_et": "Leht kohandub nii telefoni kui ka arvuti ekraanile.",
+      "uus_ru": "Страница подстраивается и под телефон, и под компьютер."
+    },
+    {
+      "enne_et": "Väljad „Email“ ja „Telefon“ on lehel tühjad.",
+      "enne_ru": "Поля «Email» и «Телефон» на странице пустые.",
+      "uus_et": "Aadress, lahtiolekuajad, kaart ja Instagram on ühes kohas.",
+      "uus_ru": "Адрес, часы работы, карта и Instagram собраны в одном месте."
+    },
+    {
+      "uus_et": "Samad neli keelt mis praegu: eesti, inglise, soome ja rootsi.",
+      "uus_ru": "Те же четыре языка, что сейчас: эстонский, английский, финский и шведский."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261223_111600_0086b9c7-c4c3-4acc-a7db-af491e8a6457.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261223_111601_57231f8a-3cda-41c2-82a5-2bb58d7d5fea.png"
+    }
+  ]
+}

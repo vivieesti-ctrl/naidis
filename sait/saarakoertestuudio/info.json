@@ -1,0 +1,39 @@
+{
+  "id": "saarakoertestuudio",
+  "firma": "Saara Koertestuudio",
+  "url": "https://saarakoertestuudio.eu/",
+  "domeen": "saarakoertestuudio.eu",
+  "keel": "et",
+  "kuupaev": "24.12.2026",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Google’i jaoks on lehe pealkiri lihtsalt „Avaleht“ ja kirjeldus on tühi.",
+      "enne_ru": "Для Google заголовок страницы — просто «Avaleht» («Главная»), а описание пустое.",
+      "uus_et": "Pealkiri ja kirjeldus ütlevad kohe: koertesalong Nõmmel, Tallinnas.",
+      "uus_ru": "Заголовок и описание сразу говорят: салон для собак в Нымме, Таллин."
+    },
+    {
+      "enne_et": "Esimesel ekraanil on tutvustus „Meist“; telefon, aadress ja lahtiolekuajad on lehe lõpus.",
+      "enne_ru": "На первом экране — рассказ «О нас», а телефон, адрес и часы работы в самом конце страницы.",
+      "uus_et": "Mida salong teeb, aadress, ajad ja helistamise nupp on näha kohe.",
+      "uus_ru": "Чем занимается салон, адрес, часы и кнопка звонка видны сразу."
+    },
+    {
+      "enne_et": "Hinnakirjas on teenused ja koeratõud ühes pikas nimekirjas segamini.",
+      "enne_ru": "В прайсе услуги и породы собак идут вперемешку одним длинным списком.",
+      "uus_et": "Teenused on eraldi ja tõud tähestiku järjekorras, oma koera hinna leiab kiiresti.",
+      "uus_ru": "Услуги отдельно, породы по алфавиту — цену для своей собаки легко найти."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261224_074830_e199e76c-cc88-4e3b-8521-3488cdd85ba9.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261224_074830_84321465-2a04-4c78-af5d-32db3b539120.png"
+    }
+  ]
+}

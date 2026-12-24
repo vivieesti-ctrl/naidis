@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kujundusnäidis · Saara Koertestuudio, Tallinn · Gradiart</title>
+<meta name="description" content="Koertesalong Nõmmel, Ilmarise 16-2: pügamine, trimming, küüntelõikus ja iseteenindus. Hinnad tõugude kaupa. Kujundusnäidis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#21483c;--pine2:#2d5c4d;--moss:#dfe8d6;--paper:#fbfaf4;--clay:#e2703a;--ink:#17261f;--mut:#56655c;--line:#cfd9c6}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--paper);color:var(--ink);font:18px/1.55 Figtree,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.concept{background:#ffe9a8;color:#3a2c00;font-size:14px;text-align:center;padding:8px 16px;line-height:1.4}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:28px;min-height:74px}
+.logo{font:800 23px/1 "Bricolage Grotesque",sans-serif;color:var(--pine);text-decoration:none;letter-spacing:-.02em}
+nav{display:flex;gap:26px;margin-left:auto;font-weight:500}nav a{text-decoration:none}nav a:hover{color:var(--clay)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:14px;font-weight:700;text-decoration:none;background:var(--clay);color:#1b0d05;white-space:nowrap}
+.btn:hover{background:#ef8350}
+.bar .btn{min-height:46px;padding:0 20px}
+.txt{font-weight:700;text-underline-offset:6px}
+h1,h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(42px,5.6vw,74px);line-height:1}
+h2{font-size:clamp(32px,4.2vw,52px);line-height:1.04}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:48px;align-items:center;padding-top:44px;padding-bottom:56px}
+.lead{font-size:21px;color:var(--mut);margin:22px 0 30px;max-width:25em}
+.cta{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:28px;background:var(--moss)}
+.facts{background:var(--pine);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding-top:26px;padding-bottom:26px}
+.facts b{display:block;font-size:20px}.facts span{color:#c3d6cb}
+.sec{padding:88px 0}
+.care{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.sub{color:var(--mut);margin-top:16px;max-width:27em}
+.care ul{list-style:none;padding:0;border-top:2px solid var(--pine)}
+.care li{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.care li b{font-size:21px;line-height:1.3}.care li small{display:block;font-size:16px;color:var(--mut);font-weight:400}
+.pr{font-weight:700;font-size:21px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.breeds{background:var(--moss)}
+.list{columns:3;column-gap:48px;list-style:none;padding:0;margin-top:40px}
+.list li{break-inside:avoid;display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid #bccbb2}
+.list span:last-child{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{margin-top:30px;max-width:44em}
+.strip img{display:block;width:100%;height:auto;aspect-ratio:21/8;object-fit:cover;background:var(--moss)}
+.who{max-width:24em;font:700 clamp(26px,3.2vw,40px)/1.22 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
+.who+p{margin-top:18px;color:var(--mut);max-width:36em}
+.end{background:var(--pine);color:#fff}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end}
+.end .cta{margin-top:30px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 28px;font-size:19px}dt{color:#b5ccc0}dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+footer{padding:26px 0;color:var(--mut);font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+.fab{display:none}
+@media(max-width:860px){
+nav,.bar .btn{display:none}.wrap{padding:0 18px}
+.hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:30px;padding-bottom:36px}.lead{font-size:19px;margin:16px 0 24px}.hero img{border-radius:20px;aspect-ratio:3/2}
+.facts .wrap{grid-template-columns:minmax(0,1fr);gap:14px}
+.sec{padding:60px 0}.care,.end .wrap{grid-template-columns:minmax(0,1fr);gap:32px}
+dl{font-size:17px;gap:12px 18px}.list{columns:1;margin-top:26px}.strip img{aspect-ratio:3/2}footer{padding-bottom:100px}
+.fab{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:30;box-shadow:0 8px 26px #17261f55}}
+@media(min-width:861px) and (max-width:1040px){.list{columns:2}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="concept"><b>Kujundusnäidis.</b> Gradiart’i kontseptsioon Saara Koertestuudio jaoks. See ei ole ametlik koduleht. · Пример дизайна, не официальный сайт.</div>
+<header><div class="wrap bar"><a class="logo" href="#top">Saara Koertestuudio</a>
+<nav><a href="#hooldus">Hooldus</a><a href="#hinnad">Hinnad</a><a href="#kontakt">Kontakt</a></nav>
+<a class="btn" href="tel:+37258508094">5850 8094</a></div></header>
+<main>
+<section class="hero" id="top"><div class="wrap">
+<div><h1>Koertesalong Nõmme mändide all</h1>
+<p class="lead">Pügamine, trimming, küüned ja käpad. Hinnad on kirjas tõugude kaupa, aja saate kokku leppida telefonil.</p>
+<div class="cta"><a class="btn" href="tel:+37258508094">Helista ja pane aeg kinni</a><a class="txt" href="#hinnad">Leia oma koera hind</a></div></div>
+<img src="pilt-1.jpg" alt="" width="1536" height="1024">
+</div></section>
+<section class="facts"><div class="wrap"><div><b>Ilmarise 16-2</b><span>Nõmme, Tallinn</span></div><div><b>E–R 10–18</b><span>Laupäeval ja pühapäeval suletud</span></div><div><b>+372 5850 8094</b><span>Broneerimine telefoni teel</span></div></div></section>
+<section class="sec" id="hooldus"><div class="wrap care">
+<div><h2>Hooldus, mida pakume</h2><p class="sub">Need teenused ei sõltu tõust. Pügamise hinna leiate allpool oma koera tõu juurest.</p></div>
+<ul>
+<li><b>Trimming<small>Kõik tõud</small></b><span class="pr">60–70 €</span></li>
+<li><b>Küüntelõikus</b><span class="pr">10–15 €</span></li>
+<li><b>Käpahooldus<small>Karvade pügamine</small></b><span class="pr">15 €</span></li>
+<li><b>Iseteenindus<small>1 tund</small></b><span class="pr">15 €</span></li>
+</ul></div></section>
+<section class="sec breeds" id="hinnad"><div class="wrap"><h2>Hinnad tõugude kaupa</h2>
+<ul class="list">
+<li><span>Akita</span><span>80–90 €</span></li><li><span>Austraalia lambakoer</span><span>70–80 €</span></li><li><span>Beagle</span><span>40 €</span></li><li><span>Cavalier</span><span>50–60 €</span></li><li><span>Corgi</span><span>50 €</span></li><li><span>Husky</span><span>70 €</span></li><li><span>Jack Russell</span><span>40 €</span></li><li><span>Kuldne retriiver</span><span>70–80 €</span></li><li><span>Labrador</span><span>50–60 €</span></li><li><span>Malamuut</span><span>80–90 €</span></li><li><span>Malta</span><span>60 €</span></li><li><span>Mops</span><span>40 €</span></li><li><span>Pomeranian</span><span>50–60 €</span></li><li><span>Puudel</span><span>alates 60 €</span></li><li><span>Saksa lambakoer</span><span>alates 70 €</span></li><li><span>Samojeed</span><span>80–90 €</span></li><li><span>Setter</span><span>70–90 €</span></li><li><span>Shih Tzu</span><span>60 €</span></li><li><span>Šnautser</span><span>60 €</span></li><li><span>Springer</span><span>70–90 €</span></li><li><span>Westie</span><span>50–60 €</span></li><li><span>Yorkie</span><span>50 €</span></li>
+</ul>
+<p class="note">Lõplik hind sõltub koera karva seisundist. Pusas koertele lisandub 30 € tunnis lisatöö eest, mis kulub pusade eemaldamiseks.</p></div></section>
+<div class="strip"><img src="pilt-2.jpg" alt="" loading="lazy" width="1536" height="1024"></div>
+<section class="sec"><div class="wrap"><p class="who">Salongi asutas groomer Inna, kes on loomasõber pisikesest saati.</p><p>Mõte luua omaenda salong Nõmme mändide all tekkis 2020. aasta alguses. Tehtud töid näete salongi Facebookis ja Instagramis.</p></div></section>
+<section class="sec end" id="kontakt"><div class="wrap">
+<div><h2>Tulge oma koeraga Ilmarise tänavale</h2><div class="cta"><a class="btn" href="tel:+37258508094">Helista</a><a class="txt" href="https://www.google.com/maps/search/?api=1&query=Saara+Koertestuudio+Ilmarise+16+Tallinn" target="_blank" rel="noopener">Ava kaart</a><a class="txt" href="https://www.facebook.com/SaaraKoertestuudio" target="_blank" rel="noopener">Facebook</a><a class="txt" href="https://www.instagram.com/saarakoertestuudio/" target="_blank" rel="noopener">Instagram</a></div></div>
+<dl><dt>Aadress</dt><dd>Ilmarise 16-2, Tallinn</dd><dt>Avatud</dt><dd>E–R 10–18</dd><dt>Telefon</dt><dd><a href="tel:+37258508094">+372 5850 8094</a></dd><dt>E-post</dt><dd><a href="mailto:saarakoertestuudio@gmail.com">saarakoertestuudio@gmail.com</a></dd></dl>
+</div></section>
+</main>
+<footer><div class="wrap"><span>OÜ Koertestuudio · registrikood 16019332</span><span>Kujundusnäidis: Gradiart · gradiart.eu · pildid on illustratiivsed / фото иллюстративные</span><span>Andmed: saarakoertestuudio.eu, 24.12.2026</span></div></footer>
+<a class="btn fab" href="tel:+37258508094">Helista: 5850 8094</a>
+</body>
+</html>
