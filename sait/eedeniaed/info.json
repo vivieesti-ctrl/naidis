@@ -8,8 +8,8 @@
   "kontakt": "aleksandr@gradiart.eu",
   "muutused": [
     {
-      "enne_et": "Avalehel on ainult pealkiri ja üks foto; teenused ja hinnad on menüü taga eraldi lehtedel.",
-      "enne_ru": "На главной только заголовок и одно фото, а услуги и цены спрятаны в меню на отдельных страницах.",
+      "enne_et": "Avalehel on foto, kontaktid ja lahtiolekuajad; teenused ja hinnad on menüü taga eraldi lehtedel.",
+      "enne_ru": "На главной — фото, контакты и часы работы, а услуги и цены спрятаны в меню на отдельных страницах.",
       "uus_et": "Teenused ja hinnad on kohe avalehel, rühmade kaupa.",
       "uus_ru": "Услуги и цены сразу на главной, разложены по группам."
     },
@@ -26,8 +26,8 @@
       "uus_ru": "Эстонский и русский одной кнопкой."
     },
     {
-      "uus_et": "Nupp „Broneeri aeg“ on esimesel ekraanil ja viib teie praegusesse broneerimissüsteemi.",
-      "uus_ru": "Кнопка «Записаться» на первом экране ведёт в вашу нынешнюю систему записи."
+      "uus_et": "Kinkekaart on avalehel eraldi välja toodud ja telefonis on helistamise nupp alati käepärast.",
+      "uus_ru": "Подарочная карта показана на главной отдельно, а на телефоне кнопка звонка всегда под рукой."
     }
   ],
   "pildid": [
