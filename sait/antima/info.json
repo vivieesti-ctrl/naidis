@@ -1,0 +1,43 @@
+{
+  "id": "antima",
+  "firma": "Antima Autoteenindus OÜ",
+  "url": "http://www.antima.ee/",
+  "domeen": "antima.ee",
+  "kuupaev": "29.12.2026",
+  "keel": "et",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Leht on tehtud arvutiekraani jaoks: päise pildid on 1196 pikslit laiad ja leht ei kohandu telefonile.",
+      "enne_ru": "Сайт сделан под экран компьютера: картинки в шапке шириной 1196 пикселей, под телефон страница не подстраивается.",
+      "uus_et": "Leht on telefonis mugav ja nupp „Helista“ on alati käepärast.",
+      "uus_ru": "Сайт удобен на телефоне, кнопка «Позвонить» всегда под рукой."
+    },
+    {
+      "enne_et": "Hinnad on ühel alamlehel, lahtiolekuajad teisel; avalehel neid ei ole.",
+      "enne_ru": "Цены на одной внутренней странице, часы работы на другой; на главной их нет.",
+      "uus_et": "Tööd, teie enda hinnad ja lahtiolekuajad on kohe avalehel.",
+      "uus_ru": "Работы, ваши же цены и часы работы видны сразу на главной."
+    },
+    {
+      "enne_et": "Google’i jaoks puudub lehe kirjeldus ja pealkirjas on ainult firma nimi.",
+      "enne_ru": "Для Google нет описания страницы, а в заголовке только название фирмы.",
+      "uus_et": "Selge pealkiri: autoremont ja rehvitööd Jõgeval.",
+      "uus_ru": "Понятный заголовок: ремонт авто и шиномонтаж в Йыгева."
+    },
+    {
+      "uus_et": "Teie must-kollane värvilahendus jäi alles, kiri on suurem ja kergemini loetav.",
+      "uus_ru": "Ваши чёрный и жёлтый цвета остались, а текст стал крупнее и легче читается."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261229_074339_867974dd-3d75-4cca-b429-f96a27a4acb7.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261229_074339_b2ed2ece-43b2-458a-b3cd-745d23ee20f9.png"
+    }
+  ]
+}

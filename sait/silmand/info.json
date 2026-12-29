@@ -1,0 +1,37 @@
+{
+  "id": "silmand",
+  "firma": "Silmand Auto OÜ",
+  "url": "http://www.silmand.ee/",
+  "domeen": "silmand.ee",
+  "kuupaev": "29.12.2026",
+  "keel": "et",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Kodulehe asemel avaneb praegu veateade („Fatal error“), firma infot ei ole näha.",
+      "enne_ru": "Вместо сайта сейчас открывается сообщение об ошибке («Fatal error»), информации о фирме не видно.",
+      "uus_et": "Töötav leht, kus klient näeb kohe, mida teete ja kus asute.",
+      "uus_ru": "Рабочая страница: клиент сразу видит, что вы делаете и где находитесь."
+    },
+    {
+      "enne_et": "Telefoni ja aadressi peab klient otsima registritest ja kataloogidest.",
+      "enne_ru": "Телефон и адрес клиенту приходится искать в реестрах и каталогах.",
+      "uus_et": "Telefon, e-post, aadress ja kaart on ühel lehel, helistada saab ühe puudutusega.",
+      "uus_ru": "Телефон, почта, адрес и карта на одной странице, позвонить можно одним нажатием."
+    },
+    {
+      "uus_et": "Teenused on rühmadesse jagatud tekstina, et Google leiaks need üles.",
+      "uus_ru": "Услуги написаны текстом и разделены на группы, чтобы Google их находил."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261229_074339_d2766588-3a87-4528-ad49-21f7ccb5acc1.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261229_074340_ffd30d8e-8677-4ffa-bf4a-733bbaace6e7.png"
+    }
+  ]
+}

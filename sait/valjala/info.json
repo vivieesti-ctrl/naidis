@@ -1,0 +1,43 @@
+{
+  "id": "valjala",
+  "firma": "Valjala Autoteenindus OÜ",
+  "url": "http://www.valjalaautoteenindus.ee/",
+  "domeen": "valjalaautoteenindus.ee",
+  "kuupaev": "29.12.2026",
+  "keel": "et",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Avalehe lingid „Loe lisaks“ rehvitööde ja autoremondi juures viivad lehele „soovitud lehte ei leitud“.",
+      "enne_ru": "Ссылки «Loe lisaks» у шиномонтажа и ремонта на главной ведут на страницу «страница не найдена».",
+      "uus_et": "Kogu info on ühel lehel ja kõik lingid töötavad.",
+      "uus_ru": "Вся информация на одной странице, и все ссылки работают."
+    },
+    {
+      "enne_et": "Telefon ja aadress on avalehel ainult päris lehe lõpus.",
+      "enne_ru": "Телефон и адрес на главной стоят только в самом низу.",
+      "uus_et": "Telefon, aadress ja nupp „Helista“ on kohe alguses, telefonis alati käepärast.",
+      "uus_ru": "Телефон, адрес и кнопка «Позвонить» в самом начале, на телефоне всегда под рукой."
+    },
+    {
+      "enne_et": "Google’i jaoks puudub lehe kirjeldus.",
+      "enne_ru": "Для Google нет описания страницы.",
+      "uus_et": "Selge pealkiri ja kirjeldus: autoremont ja rehvivahetus Valjalas, Saaremaal.",
+      "uus_ru": "Понятный заголовок и описание: ремонт авто и шиномонтаж в Вальяла, Сааремаа."
+    },
+    {
+      "uus_et": "Teie hinnakiri ja haagise rendi hinnad on avalehel selgetes tabelites.",
+      "uus_ru": "Ваш прайс и цены аренды прицепа на главной в понятных таблицах."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261229_074340_019f8a8a-d4a0-4ee4-8d28-45df99f214bc.png"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261229_074340_852e626a-58ad-422c-8c4d-0c90b395b98e.png"
+    }
+  ]
+}
