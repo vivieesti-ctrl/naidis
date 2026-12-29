@@ -20,10 +20,10 @@
       "uus_ru": "Телефон, адрес и кнопка «Позвонить» в самом начале, на телефоне всегда под рукой."
     },
     {
-      "enne_et": "Google’i jaoks puudub lehe kirjeldus.",
-      "enne_ru": "Для Google нет описания страницы.",
-      "uus_et": "Selge pealkiri ja kirjeldus: autoremont ja rehvivahetus Valjalas, Saaremaal.",
-      "uus_ru": "Понятный заголовок и описание: ремонт авто и шиномонтаж в Вальяла, Сааремаа."
+      "enne_et": "Telefonis ei mahu avalehe kolmas plokk, haagise rent, ekraanile ära.",
+      "enne_ru": "На телефоне третий блок главной, аренда прицепа, не помещается на экран.",
+      "uus_et": "Leht kohandub telefonile ja kõik teenused on loetavad.",
+      "uus_ru": "Страница подстраивается под телефон, все услуги легко прочитать."
     },
     {
       "uus_et": "Teie hinnakiri ja haagise rendi hinnad on avalehel selgetes tabelites.",
