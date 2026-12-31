@@ -1,0 +1,43 @@
+{
+  "id": "keevituskoda",
+  "firma": "Keevituskoda OÜ",
+  "url": "http://www.keevituskoda.ee/wp/",
+  "domeen": "keevituskoda.ee",
+  "kuupaev": "31.12.2026",
+  "keel": "et",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Kontaktilehel on teatevormi asemel näha kood „[wd_contact_form…]“.",
+      "enne_ru": "На странице контактов вместо формы виден код «[wd_contact_form…]».",
+      "uus_et": "Telefon, e-post ja kaart on avalehel ühe puudutuse kaugusel.",
+      "uus_ru": "Телефон, почта и карта на главной — в одно касание."
+    },
+    {
+      "enne_et": "Teenuste lehel on teksti sees koodijupid „[ezcol_1half]“.",
+      "enne_ru": "На странице услуг среди текста видны куски кода «[ezcol_1half]».",
+      "uus_et": "Teenused on kahes selges rühmas: hambalõikepingitööd ja muud metallitööd.",
+      "uus_ru": "Услуги в двух понятных группах: зуборезные работы и другая металлообработка."
+    },
+    {
+      "enne_et": "Leht avaneb ilma turvalise ühenduseta (https).",
+      "enne_ru": "Сайт открывается без защищённого соединения (https).",
+      "uus_et": "Uus leht töötab turvalise ühendusega.",
+      "uus_ru": "Новый сайт работает по защищённому соединению."
+    },
+    {
+      "uus_et": "Masinapargi mõõdud on tabelis, nii et klient näeb kohe, kas tema detail mahub pinki.",
+      "uus_ru": "Размеры станков в таблице: клиент сразу видит, поместится ли его деталь."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261231_074544_4bb75284-964e-4c8e-b136-5aeed4c4bc35.jpeg"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261231_074714_df4e6912-0e6a-43c9-bd5a-0cbd998ab50f.jpeg"
+    }
+  ]
+}

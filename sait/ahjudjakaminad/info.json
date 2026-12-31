@@ -1,0 +1,39 @@
+{
+  "id": "ahjudjakaminad",
+  "firma": "Ahju & Kaminatööde OÜ",
+  "url": "https://ahjudjakaminad.ee/",
+  "domeen": "ahjudjakaminad.ee",
+  "kuupaev": "31.12.2026",
+  "keel": "et",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Avalehel on üks foto ja paar rida teksti, tehtud tööd on peidus alamlehtedel.",
+      "enne_ru": "На главной одно фото и пара строк текста, а сделанные работы спрятаны на других страницах.",
+      "uus_et": "Suur pilt kohe alguses ja kõik tööd avalehel lühidalt lahti kirjutatud.",
+      "uus_ru": "Большое фото в начале, и все виды работ коротко описаны на главной."
+    },
+    {
+      "enne_et": "Telefoninumber on tavaline tekst, millele ei saa vajutada.",
+      "enne_ru": "Номер телефона — обычный текст, на него нельзя нажать.",
+      "uus_et": "Nupp „Helista“ on telefonis alati käepärast.",
+      "uus_ru": "Кнопка «Позвонить» на телефоне всегда под рукой."
+    },
+    {
+      "enne_et": "Alamlehtedel puudub Google’i jaoks kirjeldus.",
+      "enne_ru": "У внутренних страниц нет описания для Google.",
+      "uus_et": "Remont, korstnad ja välikaminad on eraldi pealkirjadega, et need oleks otsingus leitavad.",
+      "uus_ru": "Ремонт, трубы и уличные камины — под отдельными заголовками, чтобы их находили в поиске."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261231_074512_24ca407f-6dd4-423c-95b3-02f790ac71d5.jpeg"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261231_074715_b126904d-6ef5-4bdc-ad08-2e0c320e9716.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "kuldsedkaarid",
+  "firma": "Kuldsed Käärid OÜ",
+  "url": "https://www.kuldsedkaarid.ee/",
+  "domeen": "kuldsedkaarid.ee",
+  "kuupaev": "31.12.2026",
+  "keel": "et",
+  "kontakt": "aleksandr@gradiart.eu",
+  "muutused": [
+    {
+      "enne_et": "Leht ei kohandu telefoni ekraanile.",
+      "enne_ru": "Сайт не подстраивается под экран телефона.",
+      "uus_et": "Leht on telefonis mugav ja nupp „Helista“ on alati käepärast.",
+      "uus_ru": "Сайт удобен на телефоне, а кнопка «Позвонить» всегда под рукой."
+    },
+    {
+      "enne_et": "Kontaktilehel on aadress Tartu mnt 35, äriregistris aga J. Kunderi 8a.",
+      "enne_ru": "На странице контактов стоит адрес Tartu mnt 35, а в регистре — J. Kunderi 8a.",
+      "uus_et": "Avalehel on üks selge aadress koos kaardi, telefoni ja lahtiolekuaegadega.",
+      "uus_ru": "На главной один понятный адрес с картой, телефоном и часами работы."
+    },
+    {
+      "enne_et": "Google’i jaoks on avalehe pealkiri „Avaleht“ ja kirjeldust ei ole.",
+      "enne_ru": "Для Google заголовок главной — «Avaleht», а описания нет.",
+      "uus_et": "Pealkirjast on kohe näha, mida teete: kardinad ja kodutekstiilid mõõtude järgi.",
+      "uus_ru": "Из заголовка сразу видно, что вы делаете: шторы и домашний текстиль по размерам."
+    },
+    {
+      "uus_et": "Kardinate liigid ja õmblusabi on kõik ühel lehel.",
+      "uus_ru": "Виды штор и помощь с шитьём — всё на одной странице."
+    }
+  ],
+  "pildid": [
+    {
+      "fail": "uus/pilt-1.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261231_074544_97e827fa-f14e-4f9c-9c57-bca83aa7afea.jpeg"
+    },
+    {
+      "fail": "uus/pilt-2.jpg",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LjIcchELqduRVAak6gOJYwjlwo/hf_20261231_074512_4138dca2-a004-4365-844f-067d9f3d1124.jpeg"
+    }
+  ]
+}
